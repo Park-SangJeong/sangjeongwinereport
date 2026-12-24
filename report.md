@@ -1,4 +1,4 @@
-# 🍷 글로벌 와인 시장 리포트 — 2026년 12월 23일
+# 🍷 글로벌 와인 시장 리포트 — 2026년 12월 24일
 
 > 웹 검색 기반 일일 동향 리포트. 수치와 뉴스는 각 섹션 하단 출처를 참고하세요.
 
@@ -6,36 +6,36 @@
 
 ## 1. 이번 주 와인 시장 전반 동향
 
-연말 들어 "파인와인은 바닥을 다지는 안정화, 대중·벌크 와인은 공급 과잉 지속, 톱티어 희귀 와인은 오히려 공급난"이라는 3단 양극화 구도가 더 뚜렷해지고 있습니다.
+연말 벌크·대중 와인 시장은 "정체 속 약보합"이 이어지는 가운데, 파인와인 시장에서는 부르고뉴가 보르도를 제치고 거래대금 기준 1위 지역으로 올라서는 지각변동이 확인됐습니다.
 
-- **파인와인 리세일가, 완만한 반등 유지**: Liv-ex 집계(11월 30일 기준)로 Fine Wine 100 지수는 연초 대비 +1.6%, Fine Wine 1000 지수는 +1.4% 상승했습니다. Wine Cap의 4분기 보고서도 "급락세가 멈췄다"고 진단했는데, 이탈리아 라벨이 가장 견조해 Liv-ex 이탈리아 100 지수가 +3.9%로 최고 성과를 냈고 보르도 500 지수는 -1%로 약세가 이어지고 있습니다.
-- **나파 공급 과잉, 이제 $200 이상 고가 병까지 확산**: Wine-Searcher 자료에 따르면 $200~500대 나파 소매 오퍼가 2021년 이후 82% 늘었지만 정작 이 구간 소비자 관심(검색량)은 줄어, 고가 나파 와인 재고가 쌓이는 반면 $50 미만 저가 와인 검색량만 2026년 +22% 늘었습니다. 나파 와인의 전체 검색 점유율도 2021년 7%에서 2026년 5%대로 낮아졌습니다.
-- **부르고뉴, 톱 도멘은 오히려 공급난**: 전체 가격 지수는 Wine-Searcher 기준 최근 12개월 -1%로 약세지만, 중국 수입상들은 로마네 콩티·를레플레브 등 최상위 도멘에 대해 "작황 감소와 더 타이트해진 배정"을 체감한다고 보도됐습니다. 벌크 거래도 2026 빈티지 기준 10월 누계 -40%로 급감해 전반적 거래량 위축과 톱티어 공급난이 공존합니다.
-- **경매·옥션 시장은 아시아·미국 수요로 성장**: 프랑스 온라인 경매사 iDealwine은 2026년 들어 매출을 금액 기준 +13.6% 늘렸고, 9월 말 누계로 아시아 매출이 +30%, 미국이 +26% 급증했습니다. 크리스티 뉴욕의 12월 와인·스피릿 경매도 약 $109만에 마감하며 연말에도 거래가 꾸준합니다.
-- **신대륙 수출은 여전히 이중고**: 칠레는 상반기 와인 수출 매출이 2021년 이후 가장 약한 수준(-15.3%)을 기록했고, 미국의 12.5% 관세 부과 여파로 대미 수출이 -33% 급감했습니다. 아르헨티나는 2025년 수출액이 2009년 이후 최저인 $6억 6,100만에 그쳤고, 2026년에도 내수 판매 둔화가 겹치며 어려움이 이어지고 있습니다.
+- **벌크 와인, 12월에도 정체**: 치아티(Ciatti)의 12월 보고서에 따르면 글로벌 벌크 와인 시장은 여전히 정체 상태이며, 소비 감소 속도가 공급 감소 속도를 앞질러 재고 조정 압력이 계속되고 있습니다. 업계가 기대했던 "재배면적 축소·소규모 수확을 통한 공급 재조정"에도 불구하고 전반적인 생산 급감세는 멈춘 것으로 보입니다.
+- **2025년 글로벌 와인 소비 또 감소**: OIV(국제와인기구) 집계에 따르면 2025년 세계 와인 소비량은 전년 대비 다시 줄었고, 세계 10대 소비국 중 9개국에서 수요가 감소했습니다.
+- **상반기 세계 와인 교역 위축**: 2026년 상반기 글로벌 와인 교역량은 전년 동기 대비 -8.3% 줄었습니다. 수출 단가가 올라 매출 감소폭은 -5.2%로 다소 완화됐지만, 수출업체들은 약 8억 5,200만 유로의 매출 손실을 봤습니다. 스페인은 벌크 수출 의존도가 높아 타격이 가장 컸고, 프랑스는 가격을 낮춰서라도 물량을 지키며 점유율을 방어한 것으로 분석됩니다.
+- **부르고뉴, 거래대금 기준 보르도 추월**: Liv-ex는 2025년 부르고뉴 시장 리뷰에서 부르고뉴가 거래대금 기준으로 보르도를 제치고 가장 많이 거래되는 지역이 됐다고 밝혔습니다. 다만 성숙기에 접어든 최상급 빈티지에서는 여전히 보르도가 우위를 지키고 있습니다. 최근 10개월 지수로도 부르고뉴(+7%)가 보르도(+1~3%)를 크게 앞섰습니다.
+- **미슐랭, 사상 첫 부르고뉴 와인 셀렉션 발표**: 미슐랭이 처음으로 부르고뉴 와인 가이드를 내놓으며 9개 생산자에 최고 등급(3포도)을 부여했습니다. 이 새로운 평가 체계가 희귀 부르고뉴 와인의 배정 대기열에 실제 영향을 줄지, 아니면 또 하나의 상징적 타이틀에 그칠지는 업계의 관전 포인트입니다.
 
-**출처**: [Vinetur – 파인와인 가격 안정화 신호(Wine Cap)](https://www.vinetur.com/en/20261210112951/fine-wine-prices-show-signs-of-stabilizing-in-2026-wine-cap-says.html) · [Vinetur – 글로벌 파인와인 리세일가 +1.6%](https://www.vinetur.com/en/20261211113051/global-fine-wine-resale-prices-rose-16-through-november-after-a-prolonged-slump.html) · [Vinetur – 나파 와인 공급 과잉, $200대까지 확산](https://www.vinetur.com/en/20261126111998/new-data-show-napas-wine-glut-has-reached-bottles-priced-above-$200.html) · [Vinetur – 중국 수입상, 톱 부르고뉴 공급 타이트](https://www.vinetur.com/en/20261123111700/chinese-merchants-report-a-squeeze-in-supplies-of-top-burgundy-wines.html) · [Vinetur – 부르고뉴 가격 12개월 -1%](https://www.vinetur.com/en/20261130112343/burgundy-wine-prices-fall-1-over-12-months.html) · [Vinetur – iDealwine 2026 매출 +13.6%](https://www.vinetur.com/ja/20261210112961/french-wine-auctioneer-idealwine-reports-a-136-rise-in-sales-by-value-in-2026.html) · [Vinetur – 크리스티 뉴욕 경매 $109만](https://www.vinetur.com/en/20261210112999/christies-new-york-wine-and-spirits-auction-brings-in-$109-million.html) · [Vinetur – 칠레 상반기 수출 -15.3%](https://www.vinetur.com/en/pdf/111017/chile-posted-its-weakest-first-half-wine-export-revenue-since-2021.pdf) · [Vinetur – 아르헨티나 2025 수출 2009년 이후 최저](https://www.vinetur.com/en/amp/2026011494807/argentinas-wine-exports-fall-to-$661-million-in-2025-lowest-value-since-2009.html)
+**출처**: [Vinetur – 벌크 와인 시장, 12월에도 정체](https://www.vinetur.com/en/20261217113482/the-global-bulk-wine-market-remained-stagnant-in-december.html) · [Yahoo Finance – OIV, 2025년 와인 소비 또 감소](https://finance.yahoo.com/markets/commodities/articles/wine-consumption-fell-again-2025-111527712.html) · [Vinetur – 2026년 상반기 세계 와인 교역 -8.3%](https://vinetur.com/en/20260930108049/global-wine-trade-fell-83-in-the-first-half-of-2026.html) · [Liv-ex – 2025년 부르고뉴 시장 리뷰](https://www.liv-ex.com/?p=60902) · [Decanter – 톱 부르고뉴, 완만한 성장](https://www.decanter.com/premium/wine-investment-modest-growth-for-top-burgundies-573239/) · [En Primeur Club – 미슐랭의 와인 등급 진출](https://www.enprimeurclub.com/guide/michelin-enters-wine-ratings-opus-one-succession-rioja-tipping-point)
 
 ---
 
 ## 2. 지역별 인기 와인 현황
 
 ### 🇫🇷 프랑스 — 보르도·부르고뉴
-보르도 2025 앙 프리뫼르 캠페인이 사실상 마무리 국면으로, 평가는 엇갈립니다. 라피트 로칠드는 전년 대비 +16% 프리미엄으로 출시돼 주목받은 반면, 일부 매체는 샤토들이 전반적으로 가격을 낮춰 책정했다고 분석합니다. 2022년 고점 대비 보르도 평균 가격은 -27% 하락한 상태라, "이미 2차 시장이 더 싸다"는 구매자들의 관망세가 여전히 강합니다. 부르고뉴는 2026 빈티지 벌크 거래가 10월 누계 -40% 급감했지만, 로마네 콩티·를레플레브 같은 최상위 도멘은 중국 수입상들이 오히려 "배정이 더 타이트해졌다"고 느낄 만큼 공급난을 겪고 있어 상·하위 라벨 간 양극화가 뚜렷합니다. 2025 빈티지 부르고뉴 앙 프리뫼르도 1월 개막을 앞두고 연말부터 네고시앙 오퍼가 시작될 예정입니다.
+부르고뉴가 거래대금 기준 보르도를 제치고 가장 많이 거래되는 와인 산지로 올라섰습니다(Liv-ex). 다만 역사적으로 완숙·예외적인 빈티지의 비중이 높은 보르도는 여전히 그 영역에서 우위를 지키고 있습니다. 2025 빈티지 부르고뉴 앙 프리뫼르가 1월 개막을 앞두고 있으며, 업계에서는 전통적으로 1월을 "부르고뉴의 달"로 부를 만큼 생산자들이 거의 매일 가격과 배정량을 발표하는 시기입니다. 2025 빈티지 자체는 온화하고 건조했던 초겨울 날씨 덕에 대체로 우수한 작황으로 평가받고 있어 기대감이 높습니다.
 
 ### 🇮🇹 이탈리아 — 토스카나·피에몬테
-감베로 로쏘 'Vini d'Italia 2027' 가이드에서 토스카나가 트레 비키에리 100관으로 1위, 피에몬테가 82관으로 2위를 지켰습니다. 테누타 산 귀도의 사시카이아 2023은 모든 주요 가이드에서 상을 받은 유일한 이탈리아 와인으로 꼽혔습니다. 피에몬테에서는 바롤로 생산자 9곳이 2026년산을 "뛰어난 네비올로 수확"으로 평가하며 출시 전부터 컬렉터들의 기대가 쌓이고 있고, 상반기 수출 기준 피에몬테(+2.4%)가 토스카나(-7.4%)를 제치고 베네토에 이어 2위 수출 지역에 올라선 흐름이 하반기에도 유지되고 있습니다.
+이탈리아 통계청(Istat) 자료 기준 9월 누계 와인 수출액은 약 55.6억 유로로 전년 대비 -0.4%였는데, 지역별로는 베네토가 20억 유로를 돌파했고 피에몬테가 +7.4%로 선전한 반면 토스카나는 -0.8%였습니다. 상반기 기준으로는 피에몬테(+2.4%, 5억 6,690만 유로)가 토스카나(-7.4%, 5억 4,360만 유로)를 제치고 2위 수출 지역에 오른 흐름이 하반기까지 유지되고 있습니다. 다만 2025년산 포도 거래가는 큰 폭으로 떨어져 바르바레스코용 네비올로는 -27%, 바롤로용 네비올로도 -17.4% 하락했습니다. 그런 가운데 데디투스(Deditus) 소속 바롤로 생산자 9곳은 2026년산을 "뛰어난 네비올로 수확"으로 평가하며 톱티어 와인에 대한 기대감을 키우고 있습니다.
 
 ### 🇺🇸 미국 — 나파밸리
-공급 과잉이 고가 구간까지 번지는 모습입니다. $200~500대 나파 소매 오퍼가 2021년 이후 82% 늘었는데 정작 이 구간 소비자 검색량은 줄었고, $50 미만 저가 와인만 검색량이 +22% 늘어 "저가 쏠림" 현상이 뚜렷합니다. 12월 초 노스코스트 와인산업 엑스포에서는 일부 나파 카베르네·소노마 샤르도네 포도가 톤당 단돈 $500에 거래됐다는 보도도 나왔는데, 약 2,500만 갤런의 벌크 와인 재고가 여전히 시장에 남아 있기 때문입니다. 10월 Premiere Napa Valley 경매 낙찰가는 2023년 대비 -39% 떨어지며 $1,000 이상 낙찰 병이 전무했습니다(2014년엔 12병). 실리콘밸리은행 보고서는 반등 시점을 2027~2028년으로 내다봤습니다.
+관세가 수입 재료비뿐 아니라 와이너리 전반의 비용 구조를 흔들고 있습니다. 실리콘밸리은행 보고서에 따르면 나파밸리 평균 소매 병가는 2025년 $103로 2024년 $109에서 하락했고, 나파·소노마 와이너리의 약 30%가 2025년 테이스팅 요금을 낮췄음에도 평균 테이스팅 요금은 여전히 $80 수준입니다. 방문객 수는 작년 380만 명으로 2018년 대비 약 5만 명 줄었고, 호텔 평균 숙박비는 팬데믹 이전 대비 25% 오른 1박 $420입니다. 트럼프발 무역분쟁 여파로 일부 나파 와이너리의 캐나다向 매출이 사실상 '제로'까지 떨어졌다는 보도도 나왔습니다. 와인시장협의회(Wine Market Council) 조사로는 미국 성인 중 와인을 마시는 비율이 3년 전 34%에서 현재 29%로 줄어, 수요 기반 자체가 위축되는 모습입니다.
 
 ### 🌎 신대륙 — 칠레·아르헨티나
-칠레는 상반기 수출 매출이 €5억 6,848만으로 2021년 이후 가장 약한 수준을 기록했고(-15.3%), 7월 발효된 미국의 12.5% 관세로 대미 수출이 -33% 급감했습니다. 반면 브라질이 칠레의 최대 수출시장으로 부상해 금액 기준 +7.3% 성장했지만, 메르코수르-EU 협정 잠정 발효로 유럽산과의 경쟁이 더 치열해질 전망입니다. 아르헨티나는 2025년 수출액이 $6억 6,100만으로 2009년 이후 최저치를 기록했고, 2026년 9월 국내 출하량도 전년비 -4.7% 줄며 내수마저 둔화되는 이중고를 겪고 있습니다.
+칠레는 1~9월 누계 병입 와인 수출이 물량 -5.3%, 금액 -5.2% 줄며 외부 수요 둔화의 직격탄을 맞았지만, 60개 이상 국가와 맺은 자유무역협정 덕에 미국에서 10~20% 관세를 적용받는 아르헨티나보다는 상대적으로 유리한 처지입니다. 아르헨티나는 상반기 수출 물량이 전년비 +14% 늘었지만 수출액은 +3%에 그쳐, 벌크 비중 확대로 평균 단가가 약 -10% 떨어진 것으로 나타났습니다. 말벡은 여전히 아르헨티나 품종 수출의 핵심으로 물량 기준 68.1%, 금액 기준 64.5%를 차지하지만, 국제 수요가 화이트·로제·저알코올·새로운 포맷 쪽으로 옮겨가면서 레드 편중 구조가 리스크 요인으로 지목됩니다. 멘도사 지역의 병입 버라이어탈 와인 수출 물량은 2010년 대비 -36%까지 줄었고, 9월 내수 출하량도 -4.7% 감소해 수출·내수 모두 어려움을 겪고 있습니다.
 
 ### 🇰🇷 한국 시장
-2026년 1~9월 누계 기준 한국 와인 수입액은 전년 동기 대비 -1.1%, 물량은 -7.7% 줄며 상반기의 소폭 반등이 3분기에 상쇄됐습니다. 다만 프랑스 와인만 보면 최근 월간 기준 물량은 줄어도 금액은 늘어(물량 -4%, 금액 +5%) 고가·프리미엄 수요가 상대적으로 견조함을 보여줍니다. 국가별 점유율은 금액 기준 프랑스가 36.97%로 1위를 지켰고, 프랑스·이탈리아·미국 3국 합산 점유율이 65.12%에 달합니다. 한 시장 분석은 소비자들이 와인을 "고급 주류"보다 "대중적인 일상 음료"로 인식하는 쪽으로 이동 중이라 보며, 환율 부담이 고가 와인 시장을 더 위축시킬 가능성을 짚었습니다.
+2026년 상반기 한국의 와인 수입액은 1억 8,413만 유로로 집계됐습니다. 품목별로는 프랑스 와인이 최근 월간 기준 물량은 -4% 줄었지만 금액은 +5% 늘어 고가·프리미엄 수요가 상대적으로 견조함을 보여줬고, 금액 기준 점유율 36.97%로 여전히 1위를 지켰습니다. 반면 물량 기준으로는 스페인이 한국의 최대 공급국으로 올라섰다는 보도가 나와, 보급형 가격 경쟁에서는 스페인산이 약진하는 모습입니다. 업계에서는 소비자들이 와인을 "고급 주류"보다 "대중적인 일상 음료"로 인식하는 흐름이 굳어지고 있다고 보며, 환율 부담이 고가 와인 시장을 추가로 위축시킬 가능성을 주시하고 있습니다.
 
-**출처**: [Decanter – Bordeaux 2025 en primeur 리뷰](https://www.decanter.com/learn/bordeaux-en-primeur/bordeaux-2025-releases-lafleur-2025-debuts-as-vin-de-france/) · [Hospitality Net – 보르도 2025 앙 프리뫼르, 지금이 살 때인가](https://www.hospitalitynet.org/news/4132840/bordeaux-2025-is-it-time-to-buy-en-primeur-again) · [Vinetur – 중국 수입상, 톱 부르고뉴 공급 타이트](https://www.vinetur.com/en/20261123111700/chinese-merchants-report-a-squeeze-in-supplies-of-top-burgundy-wines.html) · [Vinetur – 부르고뉴 2026 벌크 거래 -40%](https://www.vinetur.com/en/20261211113050/bulk-trade-in-burgundys-2026-vintage-falls-40-through-october.html) · [Wine Industry Advisor – 감베로 로쏘 Vini d'Italia 2027](https://wineindustryadvisor.com/2026/12/17/gambero-rosso-marks-40-years-of-italian-wine-excellence-with-release-of-vini-ditalia-2027/) · [Vinetur – 바롤로 9개 생산자, 2026 수확 호평](https://www.vinetur.com/hi/20261214113201/nine-barolo-producers-report-an-excellent-2026-nebbiolo-harvest.html) · [Vinetur – 피에몬테, 토스카나 제치고 2위](https://www.vinetur.com/en/20261124111806/piedmont-overtakes-tuscany-after-wine-exports-rise-24.html) · [Vinetur – 나파 와인 공급 과잉, $200대까지 확산](https://www.vinetur.com/en/20261126111998/new-data-show-napas-wine-glut-has-reached-bottles-priced-above-$200.html) · [Vinetur – Premiere Napa Valley 경매 -39%](https://www.vinetur.com/en/20261013108835/premiere-napa-valley-auction-prices-fell-39-from-2023.html) · [Vinetur – 칠레 상반기 수출 -15.3%](https://www.vinetur.com/en/pdf/111017/chile-posted-its-weakest-first-half-wine-export-revenue-since-2021.pdf) · [Vinetur – 칠레 대미 수출 -33%](https://www.vinetur.com/en/amp/20260806105359/chilean-wine-exports-to-the-united-states-fell-33-in-the-first-half-of-2026.html) · [Vinetur – 아르헨티나 2025 수출 2009년 이후 최저](https://www.vinetur.com/en/amp/2026011494807/argentinas-wine-exports-fall-to-$661-million-in-2025-lowest-value-since-2009.html) · [Vinetur – 한국 상반기 와인 수입액](https://www.vinetur.com/en/20261023109648/south-koreas-wine-import-bill-fell-to-18413-million-euros-in-the-first-half-of-2026.html) · [Vinetur – 프랑스·미국·이탈리아, 한국 시장 3분의 2 점유](https://www.vinetur.com/en/20260810105461/france-us-and-italy-command-two-thirds-of-south-koreas-wine-market-by-value.html)
+**출처**: [Liv-ex – 2025년 부르고뉴 시장 리뷰](https://www.liv-ex.com/?p=60902) · [Tanners – 부르고뉴 앙 프리뫼르란](https://tanners-wines.co.uk/blogs/editorial/what-is-en-primeur-a-look-at-burgundy-2024) · [Decanter – 부르고뉴 2025 빈티지 프리뷰](https://www.decanter.com/wine/burgundy/burgundy-2025-preview-what-to-expect-from-this-hopeful-vintage/) · [WineNews – 이탈리아 와인 수출(Istat)](https://static.winenews.it/newsletters/aacf219486b512ffb8870c5c3d6d8da0.html) · [Vinetur – 피에몬테, 토스카나 제치고 2위](https://www.vinetur.com/en/20260915107164/piedmont-overtook-tuscany-in-italys-wine-exports-in-the-first-half-of-2026.html) · [Vinetur – 이탈리아 포도 가격 하락](https://www.vinetur.com/en/20260603101949/italian-wine-grape-prices-fall-across-most-regions.html) · [Vinetur – 바롤로 9개 생산자, 2026 수확 호평](https://www.vinetur.com/en/20261214113201/nine-barolo-producers-report-an-excellent-2026-nebbiolo-harvest.html) · [Patch – 나파 와이너리, 관세 속 가격 경쟁력 유지 노력](https://patch.com/california/napavalley/bay-area-wineries-try-keep-prices-competitive-amid-u-s-tariffs) · [AOL/Moneywise – 나파 와이너리, 포도밭 뽑아내는 이유](https://www.aol.com/finance/napa-valley-wineries-ripping-vineyards-120000366.html) · [Vinetur – 나파 와이너리, 캐나다 매출 제로](https://www.vinetur.com/fr/20261023109606/trumps-trade-dispute-drives-some-napa-wineries-sales-to-canada-to-zero.html) · [Vinetur – 남미 와인업계, 2026년 3중 압박](https://www.vinetur.com/en/20261112110890/south-american-wineries-face-three-separate-pressures-in-2026.html) · [Vinetur – 아르헨티나 수출 물량 +14%, 금액 +3%](https://www.vinetur.com/en/amp/20260908106784/argentinas-wine-exports-surge-179-as-bulk-white-shipments-drive-record-volumes.html) · [Vinetur – 말벡의 날, 도전적 시장 속 리더십](https://www.vinetur.com/amp/2026041899220/dia-del-malbec-liderazgo-global-en-un-mercado-cada-vez-mas-desafiante.html) · [Vinetur – 한국 상반기 와인 수입액](https://www.vinetur.com/en/20261023109648/south-koreas-wine-import-bill-fell-to-18413-million-euros-in-the-first-half-of-2026.html) · [Vinetur – 스페인, 한국 물량 기준 최대 공급국](https://www.vinetur.com/en/20260915107162/spain-became-south-koreas-largest-wine-supplier-by-volume.html)
 
 ---
 
@@ -43,115 +43,111 @@
 
 | 와인/시장 | 변동 | 비고 |
 |---|---|---|
-| 나파 $200~500대 소매 오퍼 | **2021년 이후 +82%** | 반면 이 구간 소비자 검색량은 감소, 재고 적체 심화 |
-| 나파 와인 검색 점유율 | **2021년 7% → 2026년 5%대** | $50 미만 저가 와인만 검색량 +22% |
-| Premiere Napa Valley 경매 낙찰가 | **2023년 대비 -39%** | $1,000 이상 낙찰 병 전무(2014년엔 12병) |
-| 부르고뉴 2026 빈티지 벌크 거래량(10월 누계) | **-40%** | 톱 도멘(DRC·를레플레브 등)은 오히려 배정 타이트 |
-| 부르고뉴 가격 지수(최근 12개월) | **-1%** | 화이트가 레드보다 가격 방어력 우수 |
-| 라피트 로칠드 2025 앙 프리뫼르 출시가 | **전년 대비 +16%** | 보르도 전체는 2022년 고점 대비 -27% |
-| 칠레 상반기 와인 수출 매출 | **-15.3% (2021년 이후 최저)** | 대미 수출만 -33% 더 급감(관세 12.5% 부과 영향) |
-| 아르헨티나 2025 수출액 | **$6억 6,100만 (2009년 이후 최저)** | 수출량은 2004년 이후 최저 |
-| 한국 와인 수입(1~9월 누계) | **금액 -1.1%, 물량 -7.7%** | 상반기 소폭 반등이 3분기에 상쇄 |
-| Liv-ex 이탈리아 100 지수(연초 대비) | **+3.9%** | 전 지역 지수 중 최고 성과 |
-| iDealwine 2026 경매 매출 | **+13.6% (물량 +6%)** | 아시아 매출 +30%, 미국 +26% |
+| 글로벌 와인 교역량(2026 상반기) | **-8.3%** | 매출은 -5.2%로 완화(수출단가 상승), 수출업체 손실 약 €8.52억 |
+| 부르고뉴 시장 지수(최근 10개월) | **+7%** | 보르도(+1~3%)를 큰 폭으로 앞섬, 거래대금은 보르도 추월 |
+| 바르바레스코용 네비올로 포도가 | **-27%** | 2025년산 기준, 피에몬테 전반 포도가 하락 |
+| 바롤로용 네비올로 포도가 | **-17.4%** | 다만 2026년산은 "뛰어난 수확"으로 평가되며 기대감 형성 |
+| 나파밸리 평균 소매 병가 | **$109 → $103 (2024→2025)** | 테이스팅 요금은 평균 $80 유지 |
+| 칠레 1~9월 병입 와인 수출 | **물량 -5.3%, 금액 -5.2%** | 60개+ 국가와 FTA 체결, 미국 관세 영향은 상대적으로 적음 |
+| 아르헨티나 상반기 수출 | **물량 +14%, 금액 +3%** | 벌크 비중 확대로 평균 단가 약 -10% |
+| 한국 상반기 와인 수입액 | **€1억 8,413만** | 프랑스 와인은 물량 -4%, 금액 +5%로 프리미엄 수요 견조 |
+| 이탈리아 와인 수출(9월 누계) | **-0.4%** | 피에몬테 +7.4% 선전, 토스카나 -0.8% |
+| 미국 성인 와인 음용 비율 | **34% → 29% (3년 새)** | Wine Market Council 조사, 수요 기반 자체가 축소 |
 
-전반적으로 대중·벌크 와인은 여전히 공급 과잉 속에 바닥을 다지는 반면, 최상위 희귀 와인은 중국·아시아 수요에 힘입어 오히려 공급난을 겪는 역설적 흐름이 계속되고 있습니다. 신대륙은 관세·환율 여파가 여전히 수출 통계에 직접 반영되고 있습니다.
+전반적으로 벌크·보급형 와인은 교역량 자체가 줄며 가격 경쟁이 치열한 반면, 부르고뉴 최상위 라벨과 피에몬테 신규 빈티지 기대감처럼 희소성이 분명한 구간은 상대적으로 견조하거나 오히려 강세를 보이는 양극화가 이어지고 있습니다.
 
-**출처**: [Vinetur – 나파 와인 공급 과잉, $200대까지 확산](https://www.vinetur.com/en/20261126111998/new-data-show-napas-wine-glut-has-reached-bottles-priced-above-$200.html) · [Vinetur – Premiere Napa Valley 경매 -39%](https://www.vinetur.com/en/20261013108835/premiere-napa-valley-auction-prices-fell-39-from-2023.html) · [Vinetur – 중국 수입상, 톱 부르고뉴 공급 타이트](https://www.vinetur.com/en/20261123111700/chinese-merchants-report-a-squeeze-in-supplies-of-top-burgundy-wines.html) · [Vinetur – 부르고뉴 가격 12개월 -1%](https://www.vinetur.com/en/20261130112343/burgundy-wine-prices-fall-1-over-12-months.html) · [Decanter – 라피트 2025 앙 프리뫼르 +16%](https://www.decanter.com/learn/bordeaux-en-primeur/bordeaux-2025-releases-lafleur-2025-debuts-as-vin-de-france/) · [Vinetur – 칠레 상반기 수출 -15.3%](https://www.vinetur.com/en/pdf/111017/chile-posted-its-weakest-first-half-wine-export-revenue-since-2021.pdf) · [Vinetur – 아르헨티나 2025 수출 2009년 이후 최저](https://www.vinetur.com/en/amp/2026011494807/argentinas-wine-exports-fall-to-$661-million-in-2025-lowest-value-since-2009.html) · [Vinetur – 한국 1~9월 수입 통계](https://www.vinetur.com/en/20261023109648/south-koreas-wine-import-bill-fell-to-18413-million-euros-in-the-first-half-of-2026.html) · [Vinetur – 글로벌 파인와인 리세일가 +1.6%](https://www.vinetur.com/en/20261211113051/global-fine-wine-resale-prices-rose-16-through-november-after-a-prolonged-slump.html) · [Vinetur – iDealwine 2026 매출 +13.6%](https://www.vinetur.com/ja/20261210112961/french-wine-auctioneer-idealwine-reports-a-136-rise-in-sales-by-value-in-2026.html)
-
----
-
-## 4. 다음 주(12/23~1/5경) 주목할 이슈·이벤트
-
-- **부르고뉴 2025 빈티지 앙 프리뫼르 개막 임박**: 일부 네고시앙의 오퍼가 12월 말부터 시작될 예정이며, 2026년산 수확량이 급감했던 만큼 2025 빈티지 가격 책정이 2026년산 공급난을 메울 핵심 선행 지표로 주목받고 있습니다.
-- **나파밸리 쇼케이스(1/14~17, 2027)**: 유명 와이너리와 셰프가 참여하는 나파밸리 쇼케이스 행사가 1월 중순 예정돼, 연초 미국 고가 와인 시장의 분위기를 가늠할 첫 신호로 주목받습니다.
-- **유니파이드 와인·그레이프 심포지엄(1/26~28, 캘리포니아)**: 북미 최대 규모의 와인·포도 산업 컨퍼런스로, 650개 이상 공급업체와 약 1만 4천 명의 업계 관계자가 참가합니다. 나파를 비롯한 캘리포니아의 공급 과잉·가격 전망이 주요 의제로 다뤄질 전망입니다.
-- **아커(Acker) 싱가포르 경매(1월, 마리나베이샌즈)**: 아시아 와인 경매 시즌의 신년 개막전 성격으로, 홍콩에 이은 아커의 핵심 아시아 거점 행사입니다.
-- **2027년 샴페인 수확 쿼터 논의 재개 예고**: 4년 연속 인하된 쿼터(2026년 ha당 8,800kg)가 48% 감소한 2026년 대흉작 이후 어떻게 조정될지, 리저브 와인 소진 속도와 함께 업계가 주시할 핵심 변수입니다. 통상 여름에 확정되지만 연초부터 관련 논의가 재개될 전망입니다.
-- **한국 연말·신년 성수기 절정**: 12월 마지막 주~1월 초는 송년회·신년회 수요가 가장 몰리는 시기로, 편의점·대형마트의 가성비 와인과 파인다이닝·와인바의 글라스 와인·스파클링 소비가 동시에 늘어나는 흐름이 이어질 전망입니다.
-
-**출처**: [Vinetur – 부르고뉴 2026 벌크 거래 -40%](https://www.vinetur.com/en/20261211113050/bulk-trade-in-burgundys-2026-vintage-falls-40-through-october.html) · [Kobrand – 나파밸리 쇼케이스 2027](https://www.kobrandwineandspirits.com/tag/bezel/) · [Wine Industry Advisor – Unified Wine & Grape Symposium 2027](https://wineindustryadvisor.com/events/2027-01-24/) · [The Drinks Business – Acker 싱가포르 경매](https://www.thedrinksbusiness.com/?p=728747) · [Vinetur – 샴페인 2026 수확 쿼터 8,800kg/ha](https://www.vinetur.com/en/amp/20260814105654/comite-champagne-sets-2026-harvest-limit-at-8800-kilograms-per-hectare.html)
+**출처**: [Vinetur – 2026년 상반기 세계 와인 교역 -8.3%](https://vinetur.com/en/20260930108049/global-wine-trade-fell-83-in-the-first-half-of-2026.html) · [Liv-ex – 2025년 부르고뉴 시장 리뷰](https://www.liv-ex.com/?p=60902) · [Vinetur – 이탈리아 포도 가격 하락](https://www.vinetur.com/en/20260603101949/italian-wine-grape-prices-fall-across-most-regions.html) · [Vinetur – 바롤로 9개 생산자, 2026 수확 호평](https://www.vinetur.com/en/20261214113201/nine-barolo-producers-report-an-excellent-2026-nebbiolo-harvest.html) · [AOL/Moneywise – 나파 평균 병가 하락](https://www.aol.com/finance/napa-valley-wineries-ripping-vineyards-120000366.html) · [Vinetur – 남미 와인업계, 2026년 3중 압박](https://www.vinetur.com/en/20261112110890/south-american-wineries-face-three-separate-pressures-in-2026.html) · [Vinetur – 아르헨티나 수출 물량 +14%, 금액 +3%](https://www.vinetur.com/en/amp/20260908106784/argentinas-wine-exports-surge-179-as-bulk-white-shipments-drive-record-volumes.html) · [Vinetur – 한국 상반기 와인 수입액](https://www.vinetur.com/en/20261023109648/south-koreas-wine-import-bill-fell-to-18413-million-euros-in-the-first-half-of-2026.html) · [WineNews – 이탈리아 와인 수출(Istat)](https://static.winenews.it/newsletters/aacf219486b512ffb8870c5c3d6d8da0.html) · [Patch – 나파 와이너리, 관세 속 가격 경쟁력 유지 노력](https://patch.com/california/napavalley/bay-area-wineries-try-keep-prices-competitive-amid-u-s-tariffs)
 
 ---
 
-## 5. 오늘의 품종 공부 — 하르슐레벨루 (Hárslevelű)
+## 4. 다음 주(12/24~1/상순) 주목할 이슈·이벤트
 
-> 과거 리포트에서 헝가리 와인은 아직 다룬 적이 없어, 토카이의 '숨은 조연'인 하르슐레벨루를 오늘의 품종으로 선정했습니다. 2026 빈티지가 열해·가뭄으로 수확량이 절반 가까이 줄며 "스위트 아쑤보다 드라이 와인의 해"로 평가받는 가운데, 토카이의 드라이 화이트 전환 흐름과 함께 재조명되고 있는 품종입니다.
+- **부르고뉴 2025 빈티지 앙 프리뫼르 개막**: 업계에서 "부르고뉴의 달"로 불리는 1월이 다가오며, 네고시앙들이 연말부터 순차적으로 2025 빈티지 가격·배정량을 발표할 예정입니다. 온화하고 건조했던 초겨울 덕에 대체로 우수한 작황으로 평가받는 만큼, 가격 책정 수준이 첫 관전 포인트입니다.
+- **나이아가라 아이스와인 페스티벌(1/15~31, 온타리오)**: 오늘의 품종(5절) 비달 블랑으로 만드는 아이스와인의 본고장 축제로, 아이스와인 빌리지 주말 행사는 1/16~18과 1/23~25에 퀸스트리트 등지에서 열릴 예정입니다. 12월 중순 영하권 혹한이 와야 비로소 수확이 시작되는 만큼, 올해도 수확 타이밍이 변수입니다.
+- **타이베이 국제 와인 엑스포(겨울, 1/15~18)**: 타이베이 세계무역센터에서 열리는 아시아권 겨울 와인 박람회로, 연초 아시아 수요 분위기를 가늠할 행사입니다.
+- **밀라노 와인프라임(WinePrime, 1/17~18)**: 프리미엄 와인을 겨냥한 신설 박람회가 밀라노 알리안츠 미코 컨벤션센터에서 첫 회를 엽니다.
+- **오슬로 '배틀 오브 보틀스' 가이아 와인 페스티벌(1/23)**: 세계적 생산자들이 참가하는 북유럽 와인 페스티벌로, 연초 유럽 와인 애호가 시장의 분위기를 보여줄 행사입니다.
+- **한국 연말·신년 성수기**: 송년회·신년회 수요가 절정에 달하는 시기로, 대형마트·편의점의 가성비 와인과 파인다이닝·와인바의 글라스 와인·스파클링·아이스와인(선물용) 소비가 동시에 몰리는 흐름이 이어질 전망입니다.
+
+**출처**: [Tanners – 부르고뉴 앙 프리뫼르란](https://tanners-wines.co.uk/blogs/editorial/what-is-en-primeur-a-look-at-burgundy-2024) · [Decanter – 부르고뉴 2025 빈티지 프리뷰](https://www.decanter.com/wine/burgundy/burgundy-2025-preview-what-to-expect-from-this-hopeful-vintage/) · [Vintage Hotels – 나이아가라 아이스와인 페스티벌 2027](https://www.vintage-hotels.com/niagaras-icewine-festival/) · [Destination Ontario – 아이스와인 빌리지 일정](https://www.destinationontario.com/en-ca/things-to-do/food-drink/food-trails-festivals/great-icescape-trip-niagara-icewine-festival) · [Luminik – 2027 타이베이 국제 와인 엑스포(겨울)](https://www.luminik.io/events/taipei-international-wine-expo.md) · [Wein.plus – 밀라노, 프리미엄 와인 박람회 신설](https://magazine.wein.plus/news/milan-announces-new-fair-for-premium-wine-in-2027-premiere-for-wineprime-exhibition-experience) · [VisitOslo – 배틀 오브 보틀스 가이아 와인 페스티벌 2027](https://www.visitoslo.com/event/battle-of-bottles-gaia-wine-festival-2027)
+
+---
+
+## 5. 오늘의 품종 공부 — 비달 블랑 (Vidal Blanc)
+
+> 12월 중순 이후 영하 8도 이하 혹한이 찾아와야 비로소 수확이 시작되는 '아이스와인'의 계절입니다. 과거 리포트에서 아직 다룬 적 없는 품종 중, 캐나다 아이스와인의 80% 이상을 책임지는 비달 블랑을 오늘(12/24)의 품종으로 선정했습니다.
 
 ### 기본 정보
-- **원어 표기**: Hárslevelű (하르슐레벨루, 헝가리어로 '보리수(린덴) 잎'이라는 뜻으로, 잎 모양이 보리수 잎과 닮았다는 데서 유래했습니다.)
-- **대표 생산국/산지**: 헝가리 토카이(Tokaj)가 핵심 산지이며, 전체 생산량의 상당 부분을 차지합니다. 숌로(Somló)·마트라(Mátra)·에게르(Eger) 등 헝가리 다른 산지에서도 소량 재배됩니다. 토카이 규정상 품종명을 라벨에 단독 표기하려면 하르슐레벨루 비중이 85% 이상이어야 합니다.
-- **포도 자체 특성**: 푸르민트(토카이 전체 식재의 약 70%)의 오랜 블렌딩 파트너로, 푸르민트보다 일찍 익고 껍질이 얇아 귀부병(보트리티스) 감염이 잘 일어나 토카이 어수(Aszú) 생산에 핵심적인 역할을 합니다. 당도가 높고 향이 풍부한 것이 특징입니다.
-- **재배 조건**: 토카이 특유의 화산성 토양과 보드로그·티서강이 만드는 가을 안개가 귀부병 발생에 유리한 환경을 만듭니다. 2026년에는 폭염과 가뭄이 겹쳐 일부 지역에서 수확량이 평년 대비 최대 절반까지 줄었다고 보도됐습니다.
-- **와인 스타일**: 꿀·린덴꽃·복숭아·스파이스 아로마가 두드러지는 풍부하고 아로마틱한 스타일로, 푸르민트보다 산도는 낮고 향은 더 화려한 편입니다. 전통적으로는 어수·레이트 하비스트 등 스위트 와인의 블렌딩 품종으로 쓰였지만, 최근에는 단일 품종 드라이 와인으로도 점점 더 많이 생산되고 있습니다.
+- **원어 표기**: Vidal Blanc (비달 블랑). 1930년대 프랑스의 포도 육종가 장 루이 비달(Jean Louis Vidal)이 개발한 하이브리드 품종으로, 위니 블랑(Ugni Blanc)과 레이용 도르(Rayon d'Or)를 교배해 만들었습니다. 원래 목적은 코냑용 증류주 생산이었습니다.
+- **대표 생산국/산지**: 캐나다가 압도적 중심지로, 온타리오주 나이아가라와 브리티시컬럼비아주 오카나간 밸리가 양대 산지입니다. 온타리오에서 아이스와인용으로 나무에 남겨두는 포도의 약 80%가 비달 블랑일 만큼 핵심 품종이며, 세계 최대 아이스와인 생산자인 이니스킬린(Inniskillin)이 대표 생산자입니다. 미국 동부·중서부 등 추운 지역에서도 소량 재배됩니다.
+- **포도 자체 특성**: 껍질이 두껍고 혹독한 추위에 강한 내한성 품종으로, 영하권에서도 당도를 높게 유지하면서 산도까지 살아있는 독특한 균형을 보여줘 아이스와인 생산에 이상적입니다.
+- **재배 조건**: 포도를 수확하지 않고 나무에 그대로 매달아둔 채 기온이 영하 8도 이하로 떨어지길 기다렸다가, 포도가 완전히 얼어붙은 상태에서 밤사이 속전속결로 수확합니다. 두꺼운 껍질 덕분에 혹한 속에서도 부패 없이 버틸 수 있습니다.
+- **와인 스타일**: 아이스와인으로 만들면 자몽·파인애플·살구·복숭아·꿀·시트러스 향이 두드러지고, 농축된 당도와 산미가 공존하는 묵직하고 강렬한 단맛이 특징입니다(캐러멜·버터스카치 뉘앙스를 언급하는 평가도 있습니다). 드라이·오프드라이 테이블 와인으로도 양조되는데, 이 경우 상큼한 열대과일·시트러스 풍미의 가벼운 화이트가 됩니다.
 
 ### 대표 와인 3~5개
-| 생산자/레이블 | 산지/스타일 | 대략적 가격대(국내 수입사 기준, 참고용) |
+| 생산자/레이블 | 산지/스타일 | 대략적 가격대(참고용, 375ml 또는 200ml 기준) |
 |---|---|---|
-| Royal Tokaji "Late Harvest" | 토카이, 하르슐레벨루 블렌드 레이트 하비스트 | 약 59,000원 (750ml) |
-| Royal Tokaji "Aszú Eszencia" | 토카이, 최상급 어수 에센시아 스위트 와인 | 약 352,000원 (500ml) |
-| Château Dereszla "Furmint Semi-Dry" | 토카이, 하르슐레벨루 블렌드 세미드라이 화이트 | 약 25,000원 (750ml) |
-| Maison Aux Pois "Szamorodni" | 토카이, 푸르민트·하르슐레벨루 주품종 사모로드니 | 약 120,000원 (750ml) |
-| Grand Tokaj "Classic Tokaji Hárslevelű" | 토카이, 단일 품종 드라이 화이트 | 약 35,000원 (750ml) |
+| Inniskillin "Vidal Icewine" | 온타리오 나이아가라, 대표 아이스와인 | 약 8만~10만 원대(375ml) |
+| Inniskillin "Pearl Vidal Icewine" | 온타리오, 프리미엄 라인 | 약 10만 원대 초반(375ml) |
+| Peller Estates "Signature Series Vidal Icewine" | 온타리오 나이아가라 | 약 6만~8만 원대(375ml) |
+| Konzelmann "Vidal Icewine" | 온타리오 나이아가라, 가족 경영 와이너리 | 약 7만 원대(375ml) |
+| Pillitteri Estates "Vidal Icewine" | 온타리오 나이아가라, 아이스와인 전문 와이너리 | 약 6만~9만 원대(375ml) |
 
-*가격은 빈티지·수입사·환율·매장에 따라 달라질 수 있어 참고용입니다. 국내에는 토카이 와인 자체가 아직 어수·스위트 와인 위주로 유통되는 편이며, 드라이 단일 품종 제품은 상대적으로 희소합니다.*
+*가격은 빈티지·수입사·환율·매장에 따라 달라질 수 있어 참고용입니다. 국내에는 아이스와인이 선물용 소용량(200ml·375ml) 패키지로 주로 유통되며, 연말·명절 시즌에 백화점·면세점 수요가 몰리는 편입니다.*
 
 ### 최근 주목받는 이유
-- **토카이의 '드라이 전환' 흐름**: 2000년대 이후 토카이 생산자들이 비싸고 생산이 까다로운 스위트 어수보다 "팔기 쉬운" 드라이 와인 생산을 늘려왔고, 이 흐름 속에서 늘 푸르민트에 가려졌던 하르슐레벨루도 단일 품종 드라이 와인으로 독립적인 주목을 받기 시작했습니다.
-- **2026년산 '드라이 와인의 해'**: 2026년은 폭염·가뭄으로 귀부병이 잘 형성되지 않아 어수용 포도 수확이 어려웠던 반면, 오히려 드라이 스타일 와인 생산에 집중하는 빈티지로 평가되며 업계의 관심이 쏠렸습니다.
-- **아로마틱 화이트 선호와 맞물린 재조명**: 꿀·린덴꽃 향의 풍부한 아로마가 최근 소믈리에들 사이에서 떠오르는 '아로마틱 화이트' 트렌드와 맞아떨어지며, 게뷰르츠트라미너·비오니에의 대안으로 언급되는 사례가 늘고 있습니다.
-- **헝가리 와인에 대한 재평가**: 토카이가 "세계에서 가장 오래된 분류 와인 산지" 중 하나라는 역사성과 함께, 이슈트반 셉시 같은 생산자들의 작업이 자니스 로빈슨 등 해외 평론가들의 재조명을 받으며 하르슐레벨루를 포함한 토카이 토착 품종 전반에 대한 관심이 커지고 있습니다.
+- **때마침 찾아온 수확 시즌**: 아이스와인은 영하 8도 이하 혹한이 와야만 수확할 수 있는 특성상 매년 12월 중순~1월이 수확 적기이며, 올해도 온타리오 와인업계가 수확 타이밍을 주시하고 있습니다. 2025 빈티지는 11월 초 이른 적설과 함께 2000년대 이후 손꼽히는 호평을 받은 바 있어, 뒤이은 아이스와인 수확에 대한 기대도 커지고 있습니다.
+- **나이아가라 아이스와인 페스티벌 시즌 임박**: 매년 1월 나이아가라 온더레이크에서 열리는 아이스와인 페스티벌(2027년은 1/15~31)이 다가오며 캐나다 안팎에서 비달 블랑 아이스와인에 대한 관심이 자연스럽게 높아지는 시기입니다.
+- **연말·신년 선물 수요**: 진하고 농축된 단맛과 작은 병 사이즈 덕에 아이스와인은 한국에서도 연말·명절 선물 세트로 꾸준히 찾는 품목이며, 디저트 와인·식후주 수요가 몰리는 시즌과 맞물려 재조명되고 있습니다.
+- **'기후위기 시대 희소성'이라는 스토리**: 혹한이 와야만 만들 수 있다는 특성상 겨울이 따뜻해질수록 수확 자체가 어려워진다는 점에서, 아이스와인은 기후변화와 직결된 희소성 내러티브를 가진 품종으로 소믈리에들 사이에서 종종 언급됩니다.
 
-**출처**: [Hungary Unlocked – 하르슐레벨루 와인 소개](https://hungaryunlocked.com/ko/harslevelu-hungarian-white-wine-grape/) · [Jancis Robinson – 하르슐레벨루 품종 설명](https://www.jancisrobinson.com/de/learn/grape-varieties/white/harslevelu) · [Jancis Robinson – 이슈트반 셉시의 토카이](https://www.jancisrobinson.com/articles/istvan-szepsys-tokaji) · [Falstaff – 토카이의 숨은 보석](https://falstaff.com/en/news/tokajs-hidden-gem) · [Wine-Searcher – 토카이 2026 빈티지](https://www.wine-searcher.com/vintage-2026-tokaj) · [Wine21 – 토카이-헤갈랴 와인 검색](https://www.wine21.com/13_search/wine_view.html?Idx=166956)
+**출처**: [Wikipedia – Vidal blanc](https://en.Wikipedia.com/wiki/Vidal_blanc) · [Wine Enthusiast – Vidal Blanc 가이드](https://www.wineenthusiast.com/basics/grapes-101/vidal-blanc-guide/) · [Wine.com – 아이스와인 가이드](https://www.wine.com/content/article/ice-wine-guide) · [WineAlign – 2026 아이스와인·레이트하비스트 내셔널 결과](https://www.winealign.com/articles/2026/07/27/results-from-the-2026-nationals-icewine-late-harvest/) · [Wines in Niagara – 2025 온타리오 수확 리뷰](https://winesinniagara.com/2026/03/winemakers-growers-offer-thoughts-on-2025-harvest-in-niagara/) · [Vintage Hotels – 나이아가라 아이스와인 페스티벌 2027](https://www.vintage-hotels.com/niagaras-icewine-festival/) · [Destination Ontario – 온타리오 아이스와인 가이드](https://www.destinationontario.com/en-ca/things-to-do/food-drink/wineries/ultimate-guide-niagaras-ice-wine)
 
 ---
 
 ## 6. 한국 외식업계 와인 판매 동향
 
 ### 업장 유형별 트렌드
-- **파인다이닝**: 청담 '그랑디르'처럼 미쉐린 가이드 서울 2026에 이름을 올린 파인다이닝에서는 계절 코스에 맞춰 바뀌는 큐레이션형 와인 리스트가 특징이며, 환율 부담에도 상징성 있는 하이엔드 프랑스·이탈리아 라벨 유지에 무게를 둡니다.
-- **와인바**: 내추럴 와인과 개성 있는 비주류 품종(오늘의 품종 참조) 큐레이션이 중심이며, 논현 '비노야코스모스'처럼 국내에서 접하기 힘든 희귀 산지(일본 와인 등)를 전문적으로 다루는 틈새형 와인바도 눈에 띕니다.
-- **오마카세**: 생선 요리와 매칭되는 미네랄리티 강한 화이트·저도수 스파클링이 사케의 대안으로 꾸준히 선택되며, 가격대는 엔트리(7만~10만 원 미만)·미들(10만~20만 원)·하이엔드(20만 원 초과)로 세분화되는 추세입니다.
-- **캐주얼 다이닝**: 병 단위 주문이 부담스러운 손님을 겨냥한 '글라스 와인(BTG) 전문점'이 늘고 있으며, 미국 트렌드 리포트에서 언급되는 '와인 온 탭(케그 방식)'도 일부 캐주얼 매장에서 시도되는 분위기입니다.
+- **파인다이닝**: 연말 모임 수요가 몰리는 성수기답게, 상징성 있는 하이엔드 프랑스·이탈리아 라벨을 유지하면서도 환율 부담 탓에 페어링 코스 가격을 세분화하는 전략이 두드러집니다.
+- **와인바·다이닝 바**: "와인 다이닝"이 더 이상 일상과 동떨어진 장르가 아니라 연말 모임에서 특히 각광받는 장르로 자리잡았다는 평가가 나올 만큼 수요가 늘었습니다. 용산의 'PIC'처럼 한식·프렌치 베이스 퓨전 요리에 내추럴 와인을 매칭하는 공간, 논현의 '비노쿠스테이블'처럼 제철 식재료를 우드파이어 그릴·발효 조리법으로 다루며 와인과 짝짓는 요리 중심 와인바가 주목받고 있습니다.
+- **오마카세**: 생선 요리와 매칭되는 미네랄리티 강한 화이트·저도수 스파클링이 사케의 대안으로 꾸준히 선택되는 흐름이 이어지고 있습니다.
+- **캐주얼 다이닝**: 압구정 '사브서울'처럼 보틀 단위가 아니라 75mL·150mL 등 원하는 만큼만 주문할 수 있는 소량 주문 방식이 특징적인 사례로 꼽힙니다. 다만 연말 예약 수요가 몰리면서 노쇼 방지를 위한 예약금 정책도 함께 확산되고 있습니다.
 
 ### 서울 주요 상권 화제
-- **청담**: '그랑디르'가 미쉐린 가이드 서울 2026 셀렉티드로 이름을 올리며 개업 1년 반 만에 주목받았고, '갓포이든'은 매주 일요일 콜키지비 면제 이벤트로, '더라운드'는 콜키지 프리 정책으로 와인 애호가들 사이에서 꾸준히 화제를 모으고 있습니다.
-- **논현**: 미슐랭 투스타 출신 셰프가 운영하는 '비노야코스모스'가 국내에서 쉽게 만나기 힘든 일본 와인 라인업으로 입소문을 타고 있습니다.
-- **성수**: '요리하는 정육점' 콘셉트의 '픽픽'이 돼지고기 요리와 와인 페어링으로 주목받고 있습니다.
-- **한남**: 화덕·장작 그릴을 쓰는 우드파이어 다이닝 와인바 '불래'가 목록에 꾸준히 오르내리고 있습니다.
-- **강남/압구정**: 사브서울(Sav Seoul)이 12월 1일부터 '인당 1만 원' 예약금 정책을 도입하는 등, 수요가 몰리는 인기 와인바들이 노쇼 방지책을 강화하는 흐름이 뚜렷합니다. 스타와인리스트의 2026년 서울 가이드는 서울을 "다양성을 키우며 성장하는 와인 도시"로 평가하며 와인바·와인 레스토랑 39곳을 소개했습니다.
+- **용산**: 'PIC'가 한식·프렌치 기반 퓨전 요리와 내추럴 와인을 선보이는 공간으로 입소문을 타고 있습니다.
+- **논현**: '비노쿠스테이블'이 제철 식재료를 우드파이어 그릴·발효 등으로 조리하는 요리 중심 와인바로 주목받고 있습니다.
+- **압구정**: '사브서울'이 75mL·150mL 소량 주문과 예약금 정책을 함께 운영하며 연말 성수기 예약 수요에 대응하고 있습니다.
+- **청담**: 스타와인리스트(Star Wine List)가 발행한 2026년 서울 와인바·와인 레스토랑 39곳 가이드에도 다수 매장이 이름을 올리며, 서울이 "다양성을 키우며 성장하는 와인 도시"로 재평가받고 있습니다.
 
 ### 마진 좋은 리스트 구성 트렌드
 - **BTG(글라스 와인)의 높은 마크업**: 업계 표준 마크업은 소매가 대비 200~300% 수준이며, 희귀 와인은 최대 400%까지 붙기도 합니다.
-- **고마진 '발견형' 와인으로 대체**: 원가 급등으로 수익성이 떨어진 품목(예: 소비뇽 블랑 계열)은 BTG에서 빼고, 소믈리에가 스토리텔링하기 좋은 비주류 품종으로 교체해 마진과 차별화를 동시에 잡는 흐름이 미국發 트렌드 리포트에서 확인됩니다.
-- **대안 산지·품종으로 수익성 방어**: 프랑스 원산지 BTG 원가 부담이 커지자, 피에몬테 화이트·레드나 스페인 카바, 헝가리·포르투갈 와인 같은 가성비 대안으로 마진을 지키는 업장이 늘고 있습니다.
-- **코라뱅 등 보존 장비 활용**: 전용 케그 설비 없이도 코라뱅 같은 보존 장치로 고가 병 와인을 개봉 손실 없이 글라스로 낼 수 있어, 국내 와인바에서도 활용이 확산되고 있습니다.
+- **연말 시즌 한정 디저트·아이스와인 리스트**: 연말·신년 선물 시즌과 맞물려 작은 사이즈의 아이스와인·디저트 와인을 글라스 또는 하프보틀로 선보이는 업장이 늘며, 상대적으로 희소성 있는 품목으로 객단가를 높이는 전략이 눈에 띕니다.
+- **소량 주문제의 수익성**: 사브서울처럼 75mL·150mL 단위 주문을 받으면 보틀 개봉 후 폐기 손실을 줄이면서도 다양한 와인을 경험하고 싶은 손님 수요를 동시에 충족해 마진 관리에 유리하다는 평가가 나옵니다.
+- **예약금 정책 확산**: 연말 성수기 노쇼로 인한 매출 손실을 막기 위해 인기 와인바들이 1인당 소정의 예약금을 받는 정책을 속속 도입하고 있습니다.
 
-**출처**: [starwinelist – 서울의 와인바·와인 레스토랑 39곳(2026)](https://starwinelist.com/wine-guide/seoul-s-great-wine-bars-and-wine-restaurants) · [에스콰이어 코리아 – 그랑디르, 미쉐린 가이드 서울 2026](https://www.esquirekorea.co.kr/article/1911548) · [hotplacehunter – 청담 갓포이든·더라운드](https://hotplacehunter.co.kr/msn/article/61774/) · [hotplacehunter – 성수 픽픽](https://hotplacehunter.co.kr/msn/article/61637/) · [엘르 – 사브서울 예약금 정책](https://www.elle.co.kr/article/61639) · [Sullivan's Steakhouse – 2026년 와인 트렌드](https://www.sullivanssteakhouse.com/press/wine-trends-shaping-bars-and-restaurants-in-2026/) · [Toast POS – 와인 메뉴 디자인](https://pos.toasttab.com/ko-us/blog/on-the-line/wine-menu-design)
+**출처**: [hotplacehunter – PIC(용산)](https://hotplacehunter.co.kr/?p=57063) · [hotplacehunter – 비노쿠스테이블(논현)](https://hotplacehunter.co.kr/?p=89252) · [hotplacehunter – 사브서울, 소량 주문·예약금 정책](https://hotplacehunter.co.kr/?p=53364) · [starwinelist – 서울의 와인바·와인 레스토랑 39곳(2026)](https://starwinelist.com/wine-guide/seoul-s-great-wine-bars-and-wine-restaurants)
 
 ---
 
 ## 7. 희소·고수요 와인 동향
 
 ### 품절·배정 부족 와인
-- **도멘 드 라 로마네 콩티(DRC)·를레플레브**: 중국 수입상들이 최근 이들 톱 부르고뉴 도멘에 대해 "작황 감소와 더 타이트해진 배정"을 체감한다고 밝혔습니다. DRC는 연간 생산량이 약 6,000~8,000케이스에 불과하고 공개 판매 없이 관계 기반으로만 배정되는 구조로, 되팔기(리플리핑) 억제를 둘러싼 논쟁이 계속되고 있습니다.
-- **클로 루가르(Clos Rougeard)**: 업계에서 대표적인 '배정 와인(allocated wine)'으로 꼽히며, 충성도 높은 구매 이력이 없으면 리테일러·레스토랑도 물량을 받기 어려운 구조입니다.
-- **스크리밍 이글(나파 컬트 와인)**: Liv-ex 집계 기준 모든 빈티지를 통틀어 시장에 나온 유통 물량이 100케이스(12병들이) 미만일 정도로 극심한 공급 부족이 이어지고 있습니다. 흥미롭게도 일반 나파 와인은 공급 과잉인 것과 대조적입니다.
-- **2026년 생산 자체가 줄어든 와인**: 샴페인과 부르고뉴 피노 누아는 2026년 수확량이 전년 대비 각각 -48%, -50% 이상 줄어든 만큼, 해당 빈티지가 출시될 2028~2029년경 희소성이 한층 부각될 것으로 예상됩니다.
+- **스크리밍 이글(Screaming Eagle)**: 업계 리스트에서 "압도적 격차로 가장 선망받는 나파 카베르네"로 꼽힙니다. Liv-ex 집계로도 모든 빈티지를 통틀어 시장 유통 물량이 100케이스 미만일 정도로 극심한 공급 부족이 이어지고 있어, 전반적인 나파 공급 과잉과 대조를 이룹니다.
+- **도멘 드 라 로마네 콩티(DRC)**: 연간 생산량이 6,000~8,000케이스에 불과한 데다 공개 판매 없이 관계 기반으로만 배정되는 구조라, 희귀성이 오히려 리셀(되팔기) 가치를 더 끌어올린다는 분석이 나옵니다.
+- **배정이 타이트해지는 구조적 메커니즘**: 샌프란시스코 크로니클 보도에 따르면, 와인의 배정 물량이 좁아질수록 가격은 자연스럽게 더 오르는 경향이 있다고 분석됩니다. 와인닷컴 등 리테일러에서는 퀸테사(Quintessa) 2022처럼 인당 6병 한도를 두거나, 2028년까지 이어지는 프리세일 창구를 운영하는 등 배정 통제가 일상화되고 있습니다.
 
 ### SNS·소믈리에 커뮤니티에서 화제인 생산자/빈티지
-- **인플루언서 소믈리에가 좌우하는 완판 속도**: 디캔터 칼럼니스트 캐서린 콜은 "인플루언서 소믈리에 한 명이 경쟁업체의 와인을 하룻밤 새 완판시킬 수 있다"고 지적할 만큼, SNS가 희귀 와인 수요를 즉각적으로 끌어올리는 영향력이 커지고 있습니다. 이 때문에 비밀주의로 유명했던 와이너리들까지 공개 소통 전략을 재검토 중입니다.
-- **'유니콘 와인' 신조어 확산**: 극희귀 병을 뜻하는 소믈리에 은어 '유니콘(unicorn)'이 SNS 해시태그를 거쳐 와인 업계 전반의 용어로 자리잡았습니다.
-- **바롤로 2026 빈티지**: 데디투스 협회 생산자 9곳이 "뛰어난 네비올로 수확"으로 평가하며 출시 전부터 컬렉터들의 관심이 쏠리고 있습니다.
-- **코퍼케인(Copper Cane)**: 나파 와그너 가문 조 와그너가 설립한 와이너리로, 전반적 시장 둔화 속에서도 한국 시장(아시아 매출 1위)에서 완판 행진을 이어가며 화제를 모으고 있습니다.
+- **미슐랭의 첫 부르고뉴 셀렉션**: 미슐랭이 사상 처음으로 부르고뉴 와인 가이드를 발표하며 9개 생산자에 최고 등급(3포도)을 부여해 화제를 모았습니다. 이 새 타이틀이 실제 배정 대기열을 흔들지, 단순히 또 하나의 신뢰 지표로 남을지 업계가 주시하고 있습니다.
+- **오퍼스 원(Opus One) 수석 와인메이커 은퇴 예고**: 오랜 기간 오퍼스 원을 이끌어온 와인메이커가 2026년 수확을 끝으로 은퇴할 예정이라는 소식이 전해지며, 향후 스타일 변화 여부에 컬렉터들의 관심이 쏠리고 있습니다.
+- **크뤼 보졸레(Cru Beaujolais)로 옮겨가는 컬렉터 수요**: 부르고뉴 그랑크뤼 가격이 계속 치솟자, 진지한 컬렉터들 사이에서 상대적으로 접근 가능한 크뤼 보졸레 생산자들을 눈여겨보는 흐름이 나타나고 있습니다.
+- **바롤로 2026 빈티지**: 데디투스 협회 소속 생산자 9곳이 "뛰어난 네비올로 수확"으로 평가하며 출시 전부터 컬렉터들의 기대를 모으고 있습니다.
 
 ### 리셀·경매 프리미엄이 붙는 와인
-- **부르고뉴의 장기 수익률 독주**: Rarezza 랭킹에서 10년간 가격이 2배 이상 오른 76개 와인 중 72개가 부르고뉴산으로 확인돼, 부르고뉴 톱 라벨의 리셀 프리미엄이 압도적임을 다시 보여줍니다. 반대로 하락한 33개 와인 중에서도 부르고뉴 비중이 높아, 상위 라벨과 중하위 라벨 간 양극화가 부르고뉴 내부에서도 나타나고 있습니다.
-- **1945 로마네 콩티**: 2026년 3월 Acker 'La Paulée' 경매에서 수수료 포함 $812,500에 낙찰되며 2018년 기록($558,000) 대비 약 +46% 상승, 세계 와인 경매 사상 최고가를 경신했습니다.
-- **크리스티 뉴욕 12월 경매**: 희귀 부르고뉴·보르도·샴페인과 올드 스카치가 입찰을 견인하며 총 약 $109만에 마감, 2021년산 장-클로드 라몬네 몽라셰 6리터 병이 $27,500으로 최고가를 기록했습니다.
-- **iDealwine의 아시아 수요 급증**: 2026년 9월 말 누계 기준 iDealwine 경매에서 아시아 매출이 전년 대비 +30% 급증해, 아시아 컬렉터들의 리셀 시장 참여가 빠르게 늘고 있음을 보여줍니다.
+- **부르고뉴의 장기 수익률 독주**: 지난 10년간 가격이 2배 이상 오른 와인 76개 중 72개가 부르고뉴산으로 집계될 만큼(Rarezza 랭킹), 부르고뉴 최상위 라벨의 리셀 프리미엄이 여전히 압도적입니다.
+- **배정 희소성이 곧 프리미엄**: 스크리밍 이글처럼 공식 유통 물량 자체가 극히 적은 와인은 2차 시장에서 구조적으로 프리미엄이 붙을 수밖에 없다는 점이 다시 확인되고 있습니다.
+- **크뤼 보졸레의 재평가 가능성**: 부르고뉴 그랑크뤼의 대안으로 컬렉터 수요가 옮겨가는 조짐이 보이면서, 향후 2차 시장에서 크뤼 보졸레의 프리미엄이 커질 수 있다는 관측도 나옵니다.
 
-**출처**: [Vinetur – 중국 수입상, 톱 부르고뉴 공급 타이트](https://www.vinetur.com/en/20261123111700/chinese-merchants-report-a-squeeze-in-supplies-of-top-burgundy-wines.html) · [Puck – DRC와 리플리핑](https://puck.news/art/2026/8/can-drc-stop-collectors-from-flipping-its-wine) · [San Francisco Chronicle – 배정 와인의 작동 방식](https://preview-prod.w.sfchronicle.com/food/wine/article/allocated-bay-area-restaurants-17857170.php) · [Liv-ex – 스크리밍 이글 유통물량 부족](https://www.liv-ex.com/this-week-in-wine-screaming-eagle-and-2009-pomerols-lead-the-market/) · [Decanter – 캐서린 콜, 비밀주의 와이너리들의 변화](https://www.decanter.com/wine/katherine-cole-even-the-most-secretive-estates-are-reconsidering-their-codes-of-silence/) · [World of Fine Wine – '유니콘 와인'](https://worldoffinewine.com/news-features/unicorn-wines-5886866) · [Vinetur – 바롤로 9개 생산자, 2026 수확 호평](https://www.vinetur.com/hi/20261214113201/nine-barolo-producers-report-an-excellent-2026-nebbiolo-harvest.html) · [머니투데이 – 코퍼케인, 한국서 완판 행진](https://news.mtn.co.kr/news-detail/2026050100203952182) · [Vinetur – Rarezza 랭킹](https://www.vinetur.com/en/20261216113367/33-of-321-wines-in-rarezzas-ranking-sold-for-less-at-auction-than-a-decade-earlier.html) · [Forbes Australia – 1945 로마네 콩티 경매 최고가](https://www.forbes.com.au/life/eat-drink/this-bottle-of-1945-french-wine-just-sold-for-1-4-million-shattering-wine-auction-record/) · [Vinetur – 크리스티 뉴욕 경매 $109만](https://www.vinetur.com/en/20261210112999/christies-new-york-wine-and-spirits-auction-brings-in-$109-million.html) · [Vinetur – iDealwine 2026 매출 +13.6%](https://www.vinetur.com/ja/20261210112961/french-wine-auctioneer-idealwine-reports-a-136-rise-in-sales-by-value-in-2026.html)
+**출처**: [Liv-ex – 이번 주 와인 시장: 스크리밍 이글과 2009 포메롤](https://www.liv-ex.com/this-week-in-wine-screaming-eagle-and-2009-pomerols-lead-the-market/) · [Puck – DRC와 리플리핑](https://puck.news/art/2026/8/can-drc-stop-collectors-from-flipping-its-wine) · [San Francisco Chronicle – 배정 와인의 작동 방식](https://preview-prod.w.sfchronicle.com/food/wine/article/allocated-bay-area-restaurants-17857170.php) · [En Primeur Club – 미슐랭의 와인 등급 진출, 오퍼스 원 승계](https://www.enprimeurclub.com/guide/michelin-enters-wine-ratings-opus-one-succession-rioja-tipping-point) · [The Luxury Playbook – 2026년 가장 선망받는 와인들](https://theluxuryplaybook.com/most-coveted-wines-of-2026/) · [Vinetur – 바롤로 9개 생산자, 2026 수확 호평](https://www.vinetur.com/en/20261214113201/nine-barolo-producers-report-an-excellent-2026-nebbiolo-harvest.html) · [Vinetur – Rarezza 랭킹](https://www.vinetur.com/en/20261216113367/33-of-321-wines-in-rarezzas-ranking-sold-for-less-at-auction-than-a-decade-earlier.html)
 
 ---
 
