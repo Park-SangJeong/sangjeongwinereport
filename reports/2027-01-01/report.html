@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>글로벌 와인 시장 리포트 — 2027-01-01</title>
+<style>
+  :root {
+    --wine: #6d1b3a;
+    --wine-dark: #4a1228;
+    --gold: #b8860b;
+    --bg: #faf7f2;
+    --card: #ffffff;
+    --text: #2b2320;
+    --muted: #6b5f58;
+    --border: #e6ddd3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Malgun Gothic, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+  }
+  .container {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+  }
+  header.hero {
+    background: linear-gradient(135deg, var(--wine) 0%, var(--wine-dark) 100%);
+    color: #fff;
+    padding: 36px 28px;
+    border-radius: 16px;
+    margin-bottom: 32px;
+    box-shadow: 0 8px 24px rgba(74,18,40,0.25);
+  }
+  header.hero h1 {
+    margin: 0 0 8px;
+    font-size: 1.7rem;
+    letter-spacing: -0.01em;
+  }
+  header.hero p {
+    margin: 0;
+    opacity: 0.85;
+    font-size: 0.95rem;
+  }
+  .toc {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-bottom: 32px;
+  }
+  .toc h2 { font-size: 0.95rem; color: var(--muted); margin: 0 0 10px; text-transform: uppercase; letter-spacing: 0.04em; }
+  .toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 24px; }
+  .toc li { margin-bottom: 6px; font-size: 0.92rem; }
+  .toc a { color: var(--wine); text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
+
+  section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px 30px;
+    margin-bottom: 24px;
+  }
+  section h2 {
+    color: var(--wine-dark);
+    font-size: 1.3rem;
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--gold);
+    display: inline-block;
+  }
+  h3 {
+    color: var(--wine);
+    font-size: 1.05rem;
+    margin-top: 24px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 0.92rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 10px 12px;
+    text-align: left;
+  }
+  th {
+    background: #f3e9e3;
+    color: var(--wine-dark);
+    font-weight: 600;
+  }
+  tr:nth-child(even) td { background: #fbf8f5; }
+  ul, ol.content-list { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  blockquote {
+    background: #f6eee7;
+    border-left: 4px solid var(--gold);
+    margin: 14px 0;
+    padding: 12px 18px;
+    color: var(--muted);
+    font-size: 0.92rem;
+    border-radius: 0 8px 8px 0;
+  }
+  .sources {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px dashed var(--border);
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .sources a { color: var(--gold); text-decoration: none; }
+  .sources a:hover { text-decoration: underline; }
+  .note {
+    font-size: 0.82rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  hr.divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 28px 0;
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.82rem;
+    margin-top: 32px;
+    font-style: italic;
+  }
+  strong { color: var(--wine-dark); }
+  code { background: #f3e9e3; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+
+  @media (max-width: 600px) {
+    .toc ol { columns: 1; }
+    section { padding: 20px 18px; }
+    header.hero { padding: 26px 18px; }
+    header.hero h1 { font-size: 1.35rem; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="hero">
+    <h1>🍷 글로벌 와인 시장 리포트</h1>
+    <p>2027년 1월 1일 · 웹 검색 기반 일일 동향 요약 (출처 포함)</p>
+  </header>
+
+  <nav class="toc">
+    <h2>목차</h2>
+    <ol>
+      <li><a href="#sec1">이번 주 와인 시장 전반 동향</a></li>
+      <li><a href="#sec2">지역별 인기 와인 현황</a></li>
+      <li><a href="#sec3">최근 가격 변동이 큰 와인·품종</a></li>
+      <li><a href="#sec4">다음 주 주목할 이슈·이벤트</a></li>
+      <li><a href="#sec5">오늘의 품종 공부 — 수자오 (Sousão / Souzão)</a></li>
+      <li><a href="#sec6">한국 외식업계 와인 판매 동향</a></li>
+      <li><a href="#sec7">희소·고수요 와인 동향</a></li>
+    </ol>
+  </nav>
+
+  <section id="sec1">
+    <h2>1. 이번 주 와인 시장 전반 동향</h2>
+    <p>2027년 새해 첫날, 파인와인 시장은 "바닥은 지났지만 아직 본격 반등은 아니다"라는 평가 속에 2026년을 마감했습니다. 이탈리아·샴페인·부르고뉴가 리셀 가격 상승을 이끈 반면 보르도는 유일하게 하락했고, 미국은 나파를 중심으로 압류·파산 소식이 이어지며 구조조정이 계속되고 있습니다.</p>
+    <ul>
+      <li><strong>2026년 결산 — "완만한 회복, 양극화는 여전"</strong>: Liv-ex 기준 Fine Wine 100 지수는 11월까지 연초 대비 +1.6%(Fine Wine 1000은 +1.4%) 상승했지만, 5년 누적으로는 여전히 -15% 안팎 낮은 수준입니다. Wine Cap 4분기 보고서는 "시장이 바닥을 찍었다"며 추적 지수 18개 중 12개가 연중 상승했다고 평가했습니다.</li>
+      <li><strong>이탈리아가 회복 주도, 보르도만 하락</strong>: 11월까지 지역별 리셀 가격 상승폭은 이탈리아 100 지수가 +3.86%로 1위였고 샴페인 50(+3.78%)·버건디 150(+3.04%)이 뒤를 이었습니다. 보르도 500은 -1.02%로 추적 대상 중 유일하게 마이너스를 기록했습니다.</li>
+      <li><strong>부르고뉴, 거래대금 기준 보르도 재추월</strong>: 9월 한 달 거래대금으로는 부르고뉴가 2022년 이후 처음으로 보르도를 앞질렀습니다. 다만 2022년 고점 대비로는 가격이 여전히 약 25% 낮아, 블루칩 소수 쏠림에 의존하는 "취약한 반등"이라는 평가가 따라붙습니다.</li>
+      <li><strong>미국 — 구조조정 지속</strong>: 연말 업계 결산에서는 나파 카운티의 압류·파산 사례, 셀러도어 가격 인하 소식이 두드러졌고, 유럽연합 집행위는 2035년까지 EU 와인 소비가 약 10% 더 줄어들 것으로 전망했습니다.</li>
+      <li><strong>M&amp;A·업계 재편</strong>: 콘차이토로가 "단기 M&amp;A 기회에 열려 있다"는 입장을 밝혔고, 아르헨티나 보데가 노르톤(Bodega Norton)의 파산 가능성이 거론되는 등 공급 과잉 국면에서 산업 재편 움직임이 연말까지 이어졌습니다.</li>
+      <li><strong>스파클링은 프로세코·크레망 강세 지속</strong>: 프랑스 슈퍼마켓에서 프로세코가 2년 연속 샴페인 판매 병수를 앞질렀고, 미국에서도 프로세코 판매량이 +10.9% 늘어난 반면 샴페인은 +1.6%에 그쳤습니다. 샴페인 평균 가격이 프로세코의 약 4배에 달하는 가격 격차가 주원인으로 꼽힙니다.</li>
+    </ul>
+    <div class="sources">
+      출처:
+      <a href="https://www.vinetur.com/en/20261211113051/global-fine-wine-resale-prices-rose-16-through-november-after-a-prolonged-slump.html">Vinetur – 파인와인 리셀 가격 11월까지 1.6% 상승</a> ·
+      <a href="https://www.vinetur.com/en/20261210112951/fine-wine-prices-show-signs-of-stabilizing-in-2026-wine-cap-says.html">Vinetur – 파인와인 가격 안정화 신호(Wine Cap)</a> ·
+      <a href="https://www.vinetur.com/en/20261228114177/italian-fine-wine-prices-lead-the-global-resale-recovery-with-a-386-gain-through-november.html">Vinetur – 이탈리아, 리셀 가격 상승 주도</a> ·
+      <a href="https://www.vinetur.com/en/20261001108116/burgundy-surpassed-bordeaux-s-most-traded-region-in-september.html">Vinetur – 부르고뉴, 9월 거래대금 1위</a> ·
+      <a href="https://drinks-intel.com/news/global-drinks-intel-review-of-the-year-the-biggest-news-stories-in-2026-october-to-december/">Drinks Intel – 2026년 4분기 업계 결산</a> ·
+      <a href="https://www.vinetur.com/en/20261216113429/prosecco-sales-volume-rises-109-in-tracked-us-retail-channels.html">Vinetur – 美 프로세코 판매량 +10.9%</a>
+    </div>
+  </section>
+
+  <section id="sec2">
+    <h2>2. 지역별 인기 와인 현황</h2>
+
+    <h3>🇫🇷 프랑스 — 보르도·부르고뉴·샴페인</h3>
+    <p>보르도는 프라임 포도밭 가치가 2021년 대비 절반 이상 하락했고, Wine-Searcher의 연말 결산도 "보르도 생산자들에게 행복한 크리스마스는 아니었다"고 평가했습니다. 다만 경매 시장에서는 페트뤼스·라피트·라투르 등 블루칩 중심으로 거래대금 비중이 2024년 36%→2026년 46%까지 늘어, 일반 거래 부진·톱티어 강세의 양극화가 뚜렷합니다. 부르고뉴는 2026년 수확이 고온건조한 날씨로 전년 대비 22% 줄어들 것으로 예상되는 가운데서도, 블루칩 중심 거래로 9월 거래대금 1위를 탈환했습니다. 샴페인은 프로세코에 점유율을 내주는 와중에도 부르고뉴 크레망은 최근 2년간 수입이 급증하며 '샴페인 대안'으로 자리잡았습니다.</p>
+
+    <h3>🇮🇹 이탈리아 — 피에몬테·토스카나</h3>
+    <p>2026년 상반기 수출에서 피에몬테(바롤로·바르바레스코·가비 등)가 +7.4% 성장하며 토스카나(-0.8%)를 제치고 이탈리아 와인 수출 1위 지역에 처음 올랐고, 2026년산 빈티지도 생산자들 사이에서 "우수하다"는 평가가 이어집니다. 토스카나(브루넬로)는 몬탈치노 컨소시엄 전망 기준 2026년 판매 가치가 전년 대비 -2.7%, 물량 -3%로 줄어 약 7억 5,000만 유로 규모가 될 전망입니다. 미국은 둔화, 캐나다는 +15% 성장이 예상됩니다. 이탈리아 와인 전체는 리셀 가격 상승률 1위(+3.86%)를 기록하며 2026년 파인와인 회복을 견인한 지역으로 꼽힙니다.</p>
+
+    <h3>🇺🇸 미국 — 나파밸리</h3>
+    <p>Terrain·NielsenIQ 집계 기준 나파 오프프레미스(소매) 물량이 2026년(6월까지 12개월) +1%로 2년 만에 증가세로 전환했습니다. 다만 저가 프라이빗 라벨·할인이 회복을 견인했고, 유통사 출고량은 소매 판매보다 더 줄어 "유통 단계 재고 조정은 아직 끝나지 않았다"는 분석이 나옵니다. 2027년 전망은 "제한적 개선"에 그칠 것으로 보이며, Silicon Valley Bank는 미국 시장 전체가 2027~2028년에야 바닥을 찍을 것으로 내다봤습니다. 연말 업계 결산에서는 나파 카운티의 압류·파산 사례와 셀러도어 가격 인하가 함께 거론됐지만, 컬트 카베르네($300~600대)는 수요가 견조해 뚜렷한 양극화를 보였습니다.</p>
+
+    <h3>🌎 신대륙 — 칠레·아르헨티나 등</h3>
+    <p>공급 과잉 국면 속에서 콘차이토로가 "단기 M&amp;A 기회에 열려 있다"는 입장을 밝혔고, 아르헨티나에서는 보데가 노르톤의 파산 가능성이 거론되는 등 업계 재편 움직임이 연말까지 이어졌습니다. 동시에 보르도·부르고뉴·캘리포니아 유명 생산자들의 칠레·아르헨티나 신규 프로젝트 투자도 계속되고 있어, "구조조정과 투자 유입이 동시에 진행"되는 모습입니다.</p>
+
+    <h3>🇰🇷 한국 시장</h3>
+    <p>금양인터내셔날이 한국무역협회(KITA) 통관 자료를 분석한 결과, 스페인산 와인 수입량이 전년 대비 +38%, 수입액은 +15% 늘며 저가 공세로 칠레를 제치고 수입량 1위에 올랐습니다. 반면 칠레는 수입액·물량이 각각 -12%, -9% 감소했습니다. 프랑스는 수입액 기준 점유율 1위(약 39%)를 유지했고, 수입중량은 -4% 줄었음에도 수입금액은 +5% 늘어 프리미엄 수요가 견조함을 보여줍니다. 화이트 와인은 2023년부터 4년 연속 물량·금액이 동반 증가한 반면, 레드 와인은 지난해부터 점유율 50%선이 무너졌습니다. 병입 와인 수입액은 4년 연속 상반기 기준 하락했지만 벌크 와인 수입은 2021년 이후 두 배 이상 늘었습니다.</p>
+
+    <div class="sources">
+      출처:
+      <a href="https://biz.heraldcorp.com/article/10976378">헤럴드경제 – 금양, KITA 자료로 2026 와인 시장 분석</a> ·
+      <a href="https://news.mtn.co.kr/article/2026112822374983088">머니투데이 – 프랑스 와인 수입금액 증가</a> ·
+      <a href="https://www.vinetur.com/en/20261023109648/south-koreas-wine-import-bill-fell-to-18413-million-euros-in-the-first-half-of-2026.html">Vinetur – 한국 와인 수입액, 2026 상반기 동향</a> ·
+      <a href="https://www.vinetur.com/ru/20260915107164/piedmont-overtook-tuscany-in-italys-wine-exports-in-the-first-half-of-2026.html">Vinetur – 피에몬테, 토스카나 수출 추월</a> ·
+      <a href="https://www.vinetur.com/en/pdf/111492/brunello-di-montalcino-sales-are-set-to-reach-nearly-750-million-euros-in-2026.pdf">Vinetur – 브루넬로 디 몬탈치노 2026 판매 전망</a> ·
+      <a href="https://www.vinetur.com/en/20261109110684/napa-valley-retail-wine-volume-rose-1-ending-two-years-of-declines.html">Vinetur – 나파 소매 물량 1% 증가</a> ·
+      <a href="https://www.vinetur.com/en/20261109110646/napa-valley-wine-market-faces-only-modest-gains-in-2027.html">Vinetur – 나파 2027년 전망</a> ·
+      <a href="https://drinks-intel.com/news/global-drinks-intel-review-of-the-year-the-biggest-news-stories-in-2026-october-to-december/">Drinks Intel – 2026년 4분기 업계 결산</a>
+    </div>
+  </section>
+
+  <section id="sec3">
+    <h2>3. 최근 가격 변동이 큰 와인·품종</h2>
+    <table>
+      <tr><th>품목</th><th>변동 내용</th><th>비고</th></tr>
+      <tr><td>이탈리아 100 지수</td><td>연초 대비 +3.86%(11월 기준)</td><td>지역별 리셀 가격 상승폭 1위</td></tr>
+      <tr><td>샴페인 50 지수</td><td>연초 대비 +3.78%</td><td>크레망·프로세코에 점유율 내줘도 블루칩은 강세</td></tr>
+      <tr><td>버건디 150 지수</td><td>연초 대비 +3.04%</td><td>9월 거래대금 기준 보르도 재추월</td></tr>
+      <tr><td>보르도 500 지수</td><td>연초 대비 -1.02%</td><td>유일한 마이너스, 구조적 공급 과잉 지속</td></tr>
+      <tr><td>보르도 경매 거래대금 비중</td><td>2024년 36% → 2026년 46%</td><td>페트뤼스·라피트·라투르 등 블루칩 집중</td></tr>
+      <tr><td>브루넬로 디 몬탈치노</td><td>2026년 판매가치 -2.7%, 물량 -3%</td><td>캐나다向 +15%로 선전</td></tr>
+      <tr><td>나파 오프프레미스 물량</td><td>2026년(6월까지) +1%</td><td>2년 만에 증가 전환, 2027년은 "제한적 개선" 전망</td></tr>
+      <tr><td>스페인산 한국 수입</td><td>수입량 +38%, 수입액 +15%</td><td>저가 공세로 칠레 제치고 수입량 1위</td></tr>
+      <tr><td>칠레산 한국 수입</td><td>수입량 -9%, 수입액 -12%</td><td>스페인에 1위 자리 내줌</td></tr>
+      <tr><td>프랑스산 한국 수입</td><td>중량 -4%, 금액 +5%</td><td>프리미엄 수요 견조, 점유율 1위(약 39%) 유지</td></tr>
+      <tr><td>1945 DRC 로마네콩티(경매)</td><td>$812,500 낙찰(2026년 3월)</td><td>Acker 라 폴레 경매, 역대 와인 경매 최고가</td></tr>
+    </table>
+    <p class="note">(출처는 위 1·2·7절 각 항목 참조)</p>
+  </section>
+
+  <section id="sec4">
+    <h2>4. 다음 주 주목할 만한 이슈·이벤트</h2>
+    <ul>
+      <li><strong>Acker 싱가포르 경매(2027년 1월, 마리나베이샌즈)</strong>: Acker가 싱가포르 현지 컬렉터 기반을 넓히기 위해 준비 중인 경매로, 연초 아시아 파인와인 수요를 가늠할 지표가 될 전망입니다.</li>
+      <li><strong>Cool Climate Wine Summit, 코펜하겐(1/16~18)</strong>: 서늘한 기후 산지 생산자들이 모이는 행사로, 기후변화 대응 품종·스타일 트렌드 논의가 예상됩니다.</li>
+      <li><strong>Vinitaly India Roadshow(1/16~20, 인도)</strong>: 이탈리아 와인의 신흥 시장 공략 행보로, 인도 시장에 대한 업계 관심이 커지는 흐름을 보여줍니다.</li>
+      <li><strong>WinePrime 첫 개최, 밀라노(1/17~18)</strong>: Wine Paris·ProWein·Vinitaly 등 기존 대형 박람회에 맞서는 신규 프리미엄 와인 전시회로, 업계 반응이 주목됩니다.</li>
+      <li><strong>Unified Wine &amp; Grape Symposium, 새크라멘토(1/26~28)</strong>: 북미 최대 와인·포도 산업 컨퍼런스로, 미국 시장의 2027년 구조조정·재고 관리 전략이 핵심 의제가 될 전망입니다.</li>
+      <li><strong>Rioja Wine Trade Mission, 스페인 로그로뇨(1/26~28)</strong>: 스페인 와인의 해외 시장 확대 전략이 논의되며, 한국 시장에서도 스페인산 강세(수입량 1위)와 맞물려 관심이 예상됩니다.</li>
+      <li><strong>한국 신년 모임 시즌</strong>: 송년회에 이어 신년회 수요가 1월 초까지 이어지며, 대형마트·편의점의 연초 와인 프로모션과 파인다이닝·와인바의 스파클링·샴페인 글라스 메뉴 수요가 맞물리는 흐름이 계속될 전망입니다.</li>
+    </ul>
+  </section>
+
+  <section id="sec5">
+    <h2>5. 오늘의 품종 공부 — 수자오 (Sousão / Souzão)</h2>
+    <blockquote>과거 리포트에서 포르투갈 품종으로 토우리가 나시오날·바가·엔크루자도를 다뤘지만, 포트 블렌드의 '숨은 조연'이자 최근 단일 품종 병입이 늘고 있는 <strong>수자오</strong>는 처음 다룹니다.</blockquote>
+    <p><strong>원어 표기</strong>: 영어·무역상 표기는 Sousão 또는 Souzão이며, 포르투갈의 공식 품종명은 <strong>세자오(Sezão)</strong>입니다. 비뉴 베르드에서 쓰이는 근연종 <strong>비냥(Vinhão)</strong>과는 유전적으로 구분되는 별개 품종으로 여겨집니다.</p>
+    <p><strong>대표 생산국/산지</strong>: 원산지는 포르투갈 북부로, <strong>도루(Douro)</strong>와 <strong>다웅(Dão)</strong>에서 주로 재배됩니다. 전통적으로는 포트 와인 블렌드에 소량 섞는 보조 품종이었으나, 2010년대 이후 소량 드라이 테이블 와인으로도 병입되는 사례가 늘고 있습니다. 미국에서는 포르투갈계 이민자들이 들여온 캘리포니아 <strong>시에라 풋힐스(아마도르 카운티)</strong>에 옛날부터 드물게 남아 있으며, 아마도르의 '올드바인 필드블렌드' 부활 흐름 속에서 재조명되고 있습니다.</p>
+    <p><strong>포도 특성·재배 조건·와인 스타일</strong>: 껍질과 과육 모두 짙은 색소를 가진 '테인투리에(teinturier, 과육까지 착색되는 품종)'에 가까운 특성으로, 와인에 매우 진한 색을 부여합니다. 산도가 매우 높게 유지되는 것이 핵심 장점으로, 따뜻한 도루 지역에서도 신선함을 지켜주는 역할을 합니다. 탄닌도 단단한 편이어서 포트 블렌드에서는 색·산도·구조감을 동시에 보완하는 용도로 쓰입니다. 단일 품종 드라이 와인으로 만들면 짙은 자주색, 블랙베리·제비꽃 아로마에 높은 산도와 다부진 탄닌이 어우러진 묵직한 스타일이 됩니다.</p>
+    <p><strong>대표 와인 3~5개(생산자/레이블, 가격대)</strong>:</p>
+    <ul>
+      <li>킨타 두 노발(Quinta do Noval) 등 도루 주요 포트 하우스의 빈티지 포트 — 블렌드 내 소량 사용, 약 15만~40만 원대(빈티지 포트 기준)</li>
+      <li>심잉턴(Symington) 계열 그레이엄스·다우스(Graham's·Dow's) 포트 — 수자오 비중 확대를 공개적으로 추진 중인 그룹, 약 10만~30만 원대</li>
+      <li>제프 런퀴스트(Jeff Runquist) 아마도르 카운티 수자오 — 캘리포니아 시에라 풋힐스산 단일 품종 레드, 약 5만~8만 원대(해외 직구·수입사 기준 상이)</li>
+      <li>세인트 아만트(St. Amant) 수자오(Amador County) — 미국에서 드문 단일 품종 수자오 병입 사례, 약 4만~6만 원대</li>
+      <li>피클린(Ficklin Vineyards)·콰디(Quady) 포트 스타일 와인(캘리포니아 마데라) — 수자오를 포함한 포르투갈 품종 기반, 약 3만~5만 원대</li>
+    </ul>
+    <p><strong>최근 이 품종이 주목받는 이유</strong>: 도루의 대표 포트 하우스인 심잉턴 가문은 2015년 기준 "8년 전만 해도 수자오가 전혀 없던 포도밭에 약 15헥타르를 심었고, 향후 블렌드 비중을 15%까지 늘릴 계획"이라고 밝힌 바 있어, 포트뿐 아니라 도루 드라이 레드에서도 비중이 꾸준히 커지는 흐름입니다. 기후변화로 포도가 쉽게 과숙(過熟)하는 환경에서 산도를 지켜주는 품종의 가치가 커지면서, 업계에서는 수자오를 "기후변화 대응 카드"로 보는 시각도 있습니다. 동시에 미국 시에라 풋힐스에서는 알바렐량·토우리가 나시오날 등 다른 포르투갈 품종과 함께 '올드바인 필드블렌드' 복원 흐름 속에 다시 조명받고 있어, 포르투갈 본토와 캘리포니아 양쪽에서 동시에 관심이 커지는 다소 드문 사례입니다. 다만 니포르트(Niepoort)의 디르크 니포르트는 2024년 자신의 포도밭에는 색을 위해 수자오를 심지 않는다고 밝혀, 생산자별로 온도차가 있다는 점은 참고할 필요가 있습니다.</p>
+    <div class="sources">
+      출처:
+      <a href="https://www.jancisrobinson.com/learn/grape-varieties/red/sousao">Jancis Robinson – Sousão</a> ·
+      <a href="https://www.thedrinksbusiness.com/2015/11/five-grapes-to-watch-in-the-douro/">The Drinks Business – 도루의 주목할 품종 5가지(2015)</a> ·
+      <a href="https://www.thedrinksbusiness.com/2024/10/is-there-a-new-hero-grape-for-port/">The Drinks Business – 포트의 새 주연 품종?(2024)</a> ·
+      <a href="https://cellartours.com/blog/portugal/weird-and-wonderful-sousao">Cellar Tours – Weird and Wonderful Sousão</a> ·
+      <a href="https://caparoso.substack.com/p/the-grapes-of-portugal">Caparoso – The Grapes of Portugal</a>
+    </div>
+  </section>
+
+  <section id="sec6">
+    <h2>6. 한국 외식업계 와인 판매 동향</h2>
+
+    <h3>업장 유형별 트렌드</h3>
+    <ul>
+      <li><strong>파인다이닝</strong>: 논현동 '비노쿠스테이블'처럼 와인 수입사가 직접 운영하며 계절 메뉴와 100종 넘는 주류 리스트를 갖춘 '와인 다이닝' 업장이 계속 늘고 있습니다.</li>
+      <li><strong>와인바</strong>: 용산 'PIC'처럼 한식 베이스 퓨전 요리에 내추럴 와인을 페어링하는 다이닝바가 화제를 모으고 있습니다.</li>
+      <li><strong>오마카세</strong>: 성수 '기후'(보양식 오마카세, 8만 8천 원), 한남 '이속우화'(한우 오마카세, 홀 5만 9천 원·룸 15만 원) 등 테마형 오마카세가 늘면서 코스 가격대에 맞춘 와인·스파클링 페어링 리스트 구성이 함께 화두가 되고 있습니다.</li>
+      <li><strong>캐주얼/이탈리안 다이닝</strong>: 상암 '우노네'처럼 이탈리아 와인 위주 리스트에 글라스 와인 옵션을 넉넉히 두어 접근성을 높인 매장이 늘고 있습니다.</li>
+      <li><strong>예약·노쇼 관리</strong>: 논현동 '사브서울' 등 인기 매장은 인당 예약금(약 1만 원) 정책을 도입해 노쇼를 줄이려는 움직임을 보이고 있습니다.</li>
+    </ul>
+    <p class="note">(참고: 위 매장 정보는 매체 추천 목록 기준으로, 운영 현황·콜키지 정책은 방문 전 각 매장 SNS·지도 앱으로 재확인을 권장합니다.)</p>
+
+    <h3>서울 주요 상권 화제 레이블·이슈</h3>
+    <ul>
+      <li><strong>청담</strong>: 국제 메달 수상 와인 60여 종을 소개한 'CMB 와인 페스티벌'이 처음 청담동에서 열리며 와인 행사·팝업의 중심지로 계속 부각되고 있습니다.</li>
+      <li><strong>용산(한남 인접)</strong>: 한식 퓨전·내추럴 와인 조합의 'PIC'가 화제성 있는 다이닝바로 꼽힙니다.</li>
+      <li><strong>한남</strong>: 한우 오마카세 '이속우화'가 합리적 가격대의 한우·와인 페어링으로 주목받고 있습니다.</li>
+      <li><strong>성수</strong>: 보양식 테마 오마카세 '기후'가 계절 메뉴 기반 와인 리스트로 소개되고 있습니다.</li>
+      <li><strong>강남(논현)</strong>: 예약금 정책을 도입한 '사브서울'이 수요 쏠림 관리 사례로 거론됩니다.</li>
+    </ul>
+
+    <h3>마진 구성 트렌드</h3>
+    <p>부르고뉴 크레망이 '샴페인 대안'으로 떠오르며 최근 2년간 수입량이 급증했습니다. 업장 입장에서는 원가가 낮으면서도 축하주 수요를 흡수할 수 있어, BTG(글라스 와인) 리스트에 크레망·프로세코 등 스파클링 대안을 함께 편성해 마진율을 관리하는 흐름이 뚜렷합니다. 수자오(5절 참조)처럼 아직 국내에 덜 알려진 포르투갈·스페인계 비주류 품종을 BTG에 섞어 원가율을 낮추면서도 '발견의 재미'를 더하는 구성이 와인바·내추럴 와인 업장을 중심으로 계속 확산되고 있습니다. 화이트 와인 수입이 4년 연속 증가한 국내 트렌드를 반영해, 오마카세·스시야에서는 화이트·스파클링 중심의 짧고 선별적인 BTG 구성으로 회전율과 마진을 동시에 관리하는 경향이 나타나고 있습니다.</p>
+    <div class="sources">
+      출처:
+      <a href="https://starwinelist.com/wine-guide/seoul-s-great-wine-bars-and-wine-restaurants">Star Wine List – 서울의 와인바·와인 레스토랑</a> ·
+      <a href="https://hotplacehunter.co.kr/?p=58512">Hotplacehunter – 이색 오마카세 맛집 5곳</a> ·
+      <a href="https://hotplacehunter.co.kr/?p=59716">Hotplacehunter – 한우 오마카세 맛집 BEST4</a> ·
+      <a href="https://v.daum.net/v/20260620060306407">Daum – 부르고뉴 크레망 수입 급증</a>
+    </div>
+  </section>
+
+  <section id="sec7">
+    <h2>7. 희소·고수요 와인 동향</h2>
+
+    <h3>현재 품절·배정 부족 와인</h3>
+    <ul>
+      <li><strong>컬트 나파 카베르네</strong>: 본드(Bond)·콜긴(Colgin)·헌드레드 에이커(Hundred Acre) 등 $300~600대 컬트 라벨은 전반적인 수요 둔화 속에서도 판매가 견조합니다. 스크리밍 이글(Screaming Eagle) 스타일의 극소량 생산 라벨은 연간 생산량이 약 1,000케이스 안팎에 불과해 배정·대기자 명단 방식이 아니면 사실상 구하기 어렵습니다.</li>
+      <li><strong>고배분 그로워 샴페인</strong>: 자크 셀로스(Jacques Selosse)·윌리스 콜랭(Ulysse Collin)은 미국 내 레스토랑·소매점 사이에서도 가장 구하기 힘든 배정 와인으로 꼽히며, 샌프란시스코 지역 와인 바이어들도 "따라잡기 어렵다"고 말합니다.</li>
+      <li><strong>프랑수아 라보노(François Raveneau) 샤블리</strong>: 같은 보도에서 미국 내 가장 고배분되는 화이트 와인 중 하나로 꼽혔습니다.</li>
+    </ul>
+
+    <h3>최근 급부상 중인 '핫한' 생산자·빈티지</h3>
+    <ul>
+      <li><strong>이탈리아 피에몬테 라벨</strong>: 리셀 가격 상승률 1위(이탈리아 100, +3.86%)를 기록하며 바롤로·바르바레스코 등 톱 라벨이 2026년 파인와인 회복을 주도한 지역으로 꼽힙니다.</li>
+      <li><strong>부르고뉴 크레망</strong>: 샴페인 대안 수요로 수입이 급증하며 한국 시장에서 특히 화제성이 커지고 있습니다.</li>
+      <li><strong>수자오(Sousão) 단일 품종 와인</strong>(5절 참조): 도루·캘리포니아 양쪽에서 동시에 주목받는 드문 사례로, 소믈리에 커뮤니티에서 '발견형 와인'으로 언급되는 빈도가 늘고 있습니다.</li>
+    </ul>
+
+    <h3>리셀·경매 프리미엄</h3>
+    <ul>
+      <li><strong>역대 최고가 경신</strong>: 2026년 3월 Acker 라 폴레 경매에서 로버트 드루앵(Robert Drouhin) 개인 셀러 출품 1945년 DRC 로마네콩티 한 병이 81만 2,500달러에 낙찰되며 종전 기록(2018년, 55만 8,000달러)을 크게 넘어섰습니다. 해당 경매 전체 낙찰총액은 2,500만 달러를 넘었고 460개의 새 세계 기록이 나왔습니다.</li>
+      <li><strong>보르도, 경매 시장 점유율 상승</strong>: iDealwine 집계 기준 보르도의 경매 거래대금 비중이 2024년 36%→2026년 46%까지 늘었으며, 페트뤼스·라피트 로스차일드·라투르 등 블루칩이 이를 주도했습니다.</li>
+      <li>전반적인 파인와인 가격은 2022년 고점 대비 여전히 약 25% 낮은 수준이어서, "톱티어 블루칩·컬트 와인은 강세, 그 외 시장은 선별적 회복"이라는 양극화 구도가 2027년에도 이어질 것으로 보입니다.</li>
+    </ul>
+
+    <div class="sources">
+      출처:
+      <a href="https://preview-prod.w.sfchronicle.com/food/wine/article/allocated-bay-area-restaurants-17857170.php">San Francisco Chronicle – 베이 에어리어 고배분 와인</a> ·
+      <a href="https://www.thedrinksbusiness.com/2026/02/fine-wine-defies-downturn-as-us250-plus-bottles-keep-selling/">The Drinks Business – 컬트 와인, 침체 속 선전</a> ·
+      <a href="https://www.upi.com/Odd_News/2026/03/31/record-breaking-wine-sale/5161774983333/">UPI – 1945 DRC, 경매 역대 최고가</a> ·
+      <a href="https://www.wineberserkers.com/t/burgundy-pricing-is-still-insane-but-is-bordeaux-back-idealwine-auction-report/348434">WineBerserkers – iDealwine 경매 리포트</a>
+    </div>
+  </section>
+
+  <footer>
+    본 리포트는 AI가 웹 검색 결과를 종합해 작성한 참고용 자료이며, 투자·구매 판단의 근거로 사용하기 전 원문 확인을 권장합니다.
+  </footer>
+
+</div>
+</body>
+</html>
